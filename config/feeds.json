@@ -1,0 +1,48 @@
+[
+  {"nombre": "RafaBasa", "url": "https://rafabasa.com/feed", "tema": "Música", "filtro": "ninguno"},
+  {"nombre": "Track to Hell", "url": "https://tracktohell.com/feed", "tema": "Música", "filtro": "ninguno"},
+  {"nombre": "Cuartel del Metal", "url": "https://www.cuarteldelmetal.com/feed", "tema": "Música", "filtro": "ninguno"},
+  {"nombre": "Rock Total", "url": "https://www.rocktotal.com/feed", "tema": "Música", "filtro": "ninguno"},
+  {"nombre": "Mariskal Rock", "url": "https://mariskalrock.com/feed", "tema": "Música", "filtro": "ninguno"},
+
+  {"nombre": "Vida Extra", "url": "https://www.vidaextra.com/feedburner.xml", "tema": "Videojuegos", "filtro": "ninguno"},
+  {"nombre": "Vandal", "url": "https://vandal.elespanol.com/xml.cgi", "tema": "Videojuegos", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Xbox Game Pass", "url": "https://news.google.com/rss/search?q=Xbox+%22Game+Pass%22&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Videojuegos", "filtro": "ninguno"},
+
+  {"nombre": "Agencia SINC", "url": "https://www.agenciasinc.es/feed/Noticias", "tema": "Ciencia", "filtro": "ninguno"},
+  {"nombre": "Muy Interesante", "url": "https://muyinteresante.okdiario.com/feed/", "tema": "Ciencia", "filtro": "incluir"},
+  {"nombre": "Google Noticias — Astronomía", "url": "https://news.google.com/rss/search?q=astronom%C3%ADa+descubrimiento&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Ciencia", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Arqueología", "url": "https://news.google.com/rss/search?q=arqueolog%C3%ADa+hallazgo&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Ciencia", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Física cuántica", "url": "https://news.google.com/rss/search?q=f%C3%ADsica+cu%C3%A1ntica&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Ciencia", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Medicina e investigación", "url": "https://news.google.com/rss/search?q=investigaci%C3%B3n+m%C3%A9dica+avance&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Ciencia", "filtro": "ninguno"},
+
+  {"nombre": "Xataka", "url": "https://www.xataka.com/feedburner.xml", "tema": "Tecnología", "filtro": "incluir"},
+  {"nombre": "Hipertextual", "url": "https://www.hipertextual.com/feed", "tema": "Tecnología", "filtro": "incluir"},
+  {"nombre": "Genbeta", "url": "https://www.genbeta.com/feedburner.xml", "tema": "Tecnología", "filtro": "incluir"},
+  {"nombre": "MIT Technology Review en español", "url": "https://www.technologyreview.es/rss", "tema": "Tecnología", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Inteligencia artificial", "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Tecnología", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Ciberseguridad", "url": "https://news.google.com/rss/search?q=ciberseguridad+hackers&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Tecnología", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Robótica", "url": "https://news.google.com/rss/search?q=rob%C3%B3tica+robots&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Tecnología", "filtro": "ninguno"},
+
+  {"nombre": "Motorsport.com F1", "url": "https://es.motorsport.com/rss/f1/news/", "tema": "Deportes", "filtro": "ninguno"},
+  {"nombre": "AS", "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/portada", "tema": "Deportes", "filtro": "incluir"},
+  {"nombre": "Google Noticias — NFL", "url": "https://news.google.com/rss/search?q=NFL&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Deportes", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — NBA", "url": "https://news.google.com/rss/search?q=NBA&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Deportes", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — NHL", "url": "https://news.google.com/rss/search?q=NHL&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Deportes", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — MLB", "url": "https://news.google.com/rss/search?q=MLB+b%C3%A9isbol&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Deportes", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Champions League", "url": "https://news.google.com/rss/search?q=%22Champions+League%22&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Deportes", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Premier League", "url": "https://news.google.com/rss/search?q=%22Premier+League%22&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Deportes", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Tenis", "url": "https://news.google.com/rss/search?q=tenis+ATP+WTA&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Deportes", "filtro": "ninguno"},
+
+  {"nombre": "CriptoNoticias", "url": "https://www.criptonoticias.com/feed/", "tema": "Economía", "filtro": "ninguno"},
+  {"nombre": "Cinco Días", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada", "tema": "Economía", "filtro": "incluir"},
+  {"nombre": "Investing.com (es)", "url": "https://es.investing.com/rss/news.rss", "tema": "Economía", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Bolsa y Wall Street", "url": "https://news.google.com/rss/search?q=bolsa+%22Wall+Street%22+%C3%ADndices&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Economía", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Petróleo y oro", "url": "https://news.google.com/rss/search?q=petr%C3%B3leo+oro+materias+primas&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Economía", "filtro": "ninguno"},
+
+  {"nombre": "ONU Noticias", "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml", "tema": "Internacionales", "filtro": "ninguno"},
+  {"nombre": "DW Español", "url": "https://rss.dw.com/rdf/rss-sp-all", "tema": "Internacionales", "filtro": "incluir"},
+  {"nombre": "France 24 Español", "url": "https://www.france24.com/es/rss", "tema": "Internacionales", "filtro": "incluir"},
+  {"nombre": "BBC Mundo", "url": "https://feeds.bbci.co.uk/mundo/rss.xml", "tema": "Internacionales", "filtro": "incluir"},
+  {"nombre": "Google Noticias — Desastres naturales", "url": "https://news.google.com/rss/search?q=terremoto+hurac%C3%A1n+erupci%C3%B3n+tsunami&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Internacionales", "filtro": "ninguno"}
+]

@@ -1,0 +1,9 @@
+plantilla/
+.venv/
+__pycache__/
+# Notas internas: solo en el equipo local (decisión del Señor, spec 006)
+00_master.md
+PLAN_FASES.md
+CLAUDE.md
+specs/
+reportes/

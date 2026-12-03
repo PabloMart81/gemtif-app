@@ -1,0 +1,48 @@
+{
+  "_nota": "Candidatos para verificar con la spec 004. 'estado' indica lo que Dianita pudo comprobar desde su herramienta web; el resto está sin verificar. No se agregan a feeds.json hasta que Dianita lo decida.",
+  "candidatos": [
+    {"tema": "Música", "nombre": "RafaBasa", "url": "https://rafabasa.com/feed", "estado": "sin verificar"},
+    {"tema": "Música", "nombre": "Track to Hell", "url": "https://tracktohell.com/feed", "estado": "sin verificar"},
+    {"tema": "Música", "nombre": "Cuartel del Metal", "url": "https://www.cuarteldelmetal.com/feed", "estado": "sin verificar"},
+    {"tema": "Música", "nombre": "Rock Total", "url": "https://www.rocktotal.com/feed", "estado": "sin verificar"},
+    {"tema": "Música", "nombre": "Mariskal Rock", "url": "https://mariskalrock.com/feed", "estado": "sin verificar"},
+
+    {"tema": "Videojuegos", "nombre": "Vida Extra", "url": "https://www.vidaextra.com/feedburner.xml", "estado": "verificado: RSS 2.0, activo 29 nov 2026"},
+    {"tema": "Videojuegos", "nombre": "Vandal", "url": "https://vandal.elespanol.com/xml.cgi", "estado": "verificado: RSS 2.0, es-es, activo 30 nov 2026"},
+    {"tema": "Videojuegos", "nombre": "Xbox Wire (Latinoamérica)", "url": "https://news.xbox.com/es-latam/feed/", "estado": "sin verificar"},
+    {"tema": "Videojuegos", "nombre": "Xbox Wire (España)", "url": "https://news.xbox.com/es-es/feed/", "estado": "falló desde la herramienta web de Dianita (client_error); probar"},
+    {"tema": "Videojuegos", "nombre": "Hobby Consolas", "url": "https://www.hobbyconsolas.com/feed", "estado": "sin verificar"},
+
+    {"tema": "Ciencia", "nombre": "Agencia SINC", "url": "https://www.agenciasinc.es/feed/Noticias", "estado": "sin verificar (existe /en/feed/Report; la ruta en español es una suposición)"},
+    {"tema": "Ciencia", "nombre": "Muy Interesante", "url": "https://muyinteresante.okdiario.com/feed/", "estado": "el feed antiguo redirige aquí; sin verificar"},
+    {"tema": "Ciencia", "nombre": "National Geographic España", "url": "https://www.nationalgeographic.com.es/feeds/rss.xml", "estado": "sin verificar"},
+
+    {"tema": "Tecnología", "nombre": "Xataka", "url": "https://www.xataka.com/feedburner.xml", "estado": "verificado (ya en feeds.json)"},
+    {"tema": "Tecnología", "nombre": "Genbeta", "url": "https://www.genbeta.com/feedburner.xml", "estado": "verificado: RSS 2.0, activo 30 nov 2026; mezcla temas generales"},
+    {"tema": "Tecnología", "nombre": "Hipertextual", "url": "https://www.hipertextual.com/feed", "estado": "verificado: RSS 2.0, es, activo 30 nov 2026; incluye cine/series"},
+    {"tema": "Tecnología", "nombre": "WeLiveSecurity (es)", "url": "https://www.welivesecurity.com/es/feed/", "estado": "falló desde la herramienta web de Dianita (client_error); probar"},
+    {"tema": "Tecnología", "nombre": "Una al día (Hispasec)", "url": "https://unaaldia.hispasec.com/feed", "estado": "sin verificar"},
+    {"tema": "Tecnología", "nombre": "MIT Technology Review en español", "url": "https://www.technologyreview.es/rss", "estado": "sin verificar"},
+
+    {"tema": "Deportes", "nombre": "Motorsport.com F1 (es)", "url": "https://es.motorsport.com/rss/f1/news/", "estado": "verificado: activo 30 nov 2026; la herramienta lo vio con estructura irregular, revisar que feedparser lo lea"},
+    {"tema": "Deportes", "nombre": "AS portada", "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/portada", "estado": "sin verificar"},
+    {"tema": "Deportes", "nombre": "Marca portada", "url": "https://e00-marca.uecdn.es/rss/portada.xml", "estado": "bloqueado a la herramienta web de Dianita por robots.txt; probar"},
+    {"tema": "Deportes", "nombre": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/rss/portada.xml", "estado": "sin verificar"},
+    {"tema": "Deportes", "nombre": "Punto de Break (tenis)", "url": "https://www.puntodebreak.com/feed", "estado": "sin verificar"},
+    {"tema": "Deportes", "nombre": "Google Noticias — NFL", "url": "https://news.google.com/rss/search?q=NFL&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "bloqueado a la herramienta web de Dianita por robots.txt; probar"},
+    {"tema": "Deportes", "nombre": "Google Noticias — NBA", "url": "https://news.google.com/rss/search?q=NBA&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
+    {"tema": "Deportes", "nombre": "Google Noticias — NHL", "url": "https://news.google.com/rss/search?q=NHL&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
+    {"tema": "Deportes", "nombre": "Google Noticias — MLB", "url": "https://news.google.com/rss/search?q=MLB+b%C3%A9isbol&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
+
+    {"tema": "Economía", "nombre": "CriptoNoticias", "url": "https://www.criptonoticias.com/feed/", "estado": "verificado: RSS 2.0, es, activo 30 nov 2026"},
+    {"tema": "Economía", "nombre": "Cinco Días", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada", "estado": "sin verificar"},
+    {"tema": "Economía", "nombre": "El Economista", "url": "https://www.eleconomista.es/rss/rss-economia.php", "estado": "sin verificar"},
+    {"tema": "Economía", "nombre": "Expansión", "url": "https://e00-expansion.uecdn.es/rss/portada.xml", "estado": "sin verificar"},
+    {"tema": "Economía", "nombre": "Investing.com (es)", "url": "https://es.investing.com/rss/news.rss", "estado": "ítem más reciente del 17 oct 2026: probablemente inactivo; confirmar fecha"},
+
+    {"tema": "Internacionales", "nombre": "ONU Noticias (es)", "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml", "estado": "falló desde la herramienta web de Dianita (client_error); probar"},
+    {"tema": "Internacionales", "nombre": "DW Español", "url": "https://rss.dw.com/rdf/rss-sp-all", "estado": "bloqueado a la herramienta web de Dianita; probar"},
+    {"tema": "Internacionales", "nombre": "France 24 Español", "url": "https://www.france24.com/es/rss", "estado": "sin verificar"},
+    {"tema": "Internacionales", "nombre": "BBC Mundo", "url": "https://feeds.bbci.co.uk/mundo/rss.xml", "estado": "bloqueado a la herramienta web de Dianita; probar"}
+  ]
+}

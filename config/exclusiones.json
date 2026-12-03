@@ -1,0 +1,16 @@
+{
+  "_nota": "Exclusiones globales (aplican a todas las fuentes). 'palabras' son raíces (prefijo); 'palabras_exactas' son palabras completas. Sin tildes y en minúsculas. Refleja la lista de exclusiones del Señor (ver 00_master.md).",
+  "palabras": [
+    "tiktok", "reels", "viral", "meme", "influencer", "fake news", "desinformaci", "conspiraci", "discurso de odio",
+    "masacre", "descuartiz", "sicari", "asesin", "balacera", "decapit", "homicidi", "feminicid",
+    "guerra", "genocid", "hambruna", "bombardeo", "invasion", "misil", "ucrania", "gaza", "hamas", "hezbol",
+    "corrupci", "soborno", "peculado", "hurto", "atraco", "ladrones",
+    "pobreza", "indigencia",
+    "polariz", "electoral", "eleccion", "comicio", "psoe", "partido popular", "oposicion",
+    "religi", "vaticano", "iglesia", "papa francisco", "papa leon",
+    "farandula", "chisme", "hollywood", "telenovela", "novela", "reality", "celebridad", "alfombra roja", "grammy",
+    "noticiero", "gran hermano", "masterchef", "carnaval", "desfile"
+  ],
+  "palabras_exactas": ["robo", "robos", "famosos", "famosa", "famoso", "vox"],
+  "excluir_url": ["/seleccion/"]
+}
