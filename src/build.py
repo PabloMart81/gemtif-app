@@ -14,6 +14,8 @@ import feedparser
 RAIZ = Path(__file__).resolve().parent.parent
 ZONA = ZoneInfo("America/Bogota")
 MAX_POR_TEMA = 15
+MAX_POR_FUENTE = 6  # por fuente dentro de cada tema
+MAX_AUDITORIA = 40
 MAX_RESUMEN = 280
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
@@ -42,6 +44,13 @@ def fecha_corta(fecha):
     return f"{fecha.day} {MESES[fecha.month - 1]} {fecha.year}, {fecha:%H:%M}"
 
 
+def patrones_de(raices, exactas):
+    """Raíces coinciden por prefijo; exactas, como palabra completa."""
+    patrones = [(p, re.compile(rf"\b{re.escape(normalizar(p))}\w*")) for p in raices]
+    patrones += [(p, re.compile(rf"\b{re.escape(normalizar(p))}\b")) for p in exactas]
+    return patrones
+
+
 def palabra_excluida(texto, patrones):
     normal = normalizar(texto)
     for palabra, patron in patrones:
@@ -50,7 +59,41 @@ def palabra_excluida(texto, patrones):
     return None
 
 
-def leer_feed(feed, patrones, excluir_url, stats):
+def cargar_reglas():
+    exclusiones = json.loads((RAIZ / "config/exclusiones.json").read_text(encoding="utf-8"))
+    temas = json.loads((RAIZ / "config/temas.json").read_text(encoding="utf-8"))
+    return {
+        "excluir": patrones_de(exclusiones.get("palabras", []), exclusiones.get("palabras_exactas", [])),
+        "excluir_url": exclusiones.get("excluir_url", []),
+        "orden": temas["orden"],
+        "temas": {
+            nombre: patrones_de(t.get("incluir", []), t.get("incluir_exactas", []))
+            for nombre, t in temas["temas"].items()
+            if not nombre.startswith("_")
+        },
+    }
+
+
+def clasificar(titulo, resumen, link, feed, reglas):
+    """Devuelve ("EXCLUIDA", motivo), ("DESCARTADA", "sin tema") o ("TEMA", nombre)."""
+    fragmento = next((f for f in reglas["excluir_url"] if f in link), None)
+    if not link.startswith(("http://", "https://")):
+        return "EXCLUIDA", "enlace"
+    if fragmento:
+        return "EXCLUIDA", f"url:{fragmento}"
+    texto = f"{titulo} {resumen}"
+    palabra = palabra_excluida(texto, reglas["excluir"])
+    if palabra:
+        return "EXCLUIDA", palabra
+    if feed["filtro"] == "ninguno":
+        return "TEMA", feed["tema"]
+    coinciden = [t for t in reglas["orden"] if palabra_excluida(texto, reglas["temas"].get(t, []))]
+    if not coinciden:
+        return "DESCARTADA", "sin tema"
+    return "TEMA", feed["tema"] if feed["tema"] in coinciden else coinciden[0]
+
+
+def leer_feed(feed, reglas, stats, auditoria):
     nombre = feed["nombre"]
     try:
         datos = feedparser.parse(feed["url"])
@@ -72,25 +115,48 @@ def leer_feed(feed, patrones, excluir_url, stats):
         titulo = texto_plano(entrada.get("title", ""))
         resumen = texto_plano(entrada.get("summary", ""))
         link = entrada.get("link", "")
-        fragmento = next((f for f in excluir_url if f in link), None)
-        if not link.startswith(("http://", "https://")):
-            motivo = "enlace"
-        elif fragmento:
-            motivo = f"url:{fragmento}"
-        else:
-            motivo = palabra_excluida(f"{titulo} {resumen}", patrones)
-        if motivo:
-            stats["excluidas"] += 1
-            print(f"EXCLUIDA [{motivo}] {titulo}")
+        fecha = datetime(*tupla[:6], tzinfo=timezone.utc).astimezone(ZONA)
+        tipo, valor = clasificar(titulo, resumen, link, feed, reglas)
+        if tipo != "TEMA":
+            stats["excluidas" if tipo == "EXCLUIDA" else "descartadas"] += 1
+            auditoria[tipo].append((fecha, f"{tipo} [{valor}] {titulo}"))
             continue
         items.append({
             "titulo": titulo,
             "link": link,
-            "fecha": datetime(*tupla[:6], tzinfo=timezone.utc).astimezone(ZONA),
+            "fecha": fecha,
             "resumen": resumen,
             "feed": nombre,
+            "tema": valor,
+            "google": "news.google.com" in feed["url"],
         })
     return items
+
+
+def clave_titulo(item):
+    """Título normalizado; en Google Noticias se quita el sufijo " - Fuente"."""
+    titulo = normalizar(item["titulo"])
+    if item["google"]:
+        titulo = re.sub(r"\s+-\s+[^-]+$", "", titulo)
+    return re.sub(r"\s+", " ", titulo).strip()
+
+
+def seleccionar(items):
+    """Quita duplicados por título, ordena por fecha y aplica los topes por tema y por fuente."""
+    items = sorted(items, key=lambda i: i["fecha"], reverse=True)
+    vistos, por_fuente, elegidos = set(), {}, []
+    for item in items:
+        clave = clave_titulo(item)
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        if por_fuente.get(item["feed"], 0) >= MAX_POR_FUENTE:
+            continue
+        por_fuente[item["feed"]] = por_fuente.get(item["feed"], 0) + 1
+        elegidos.append(item)
+        if len(elegidos) == MAX_POR_TEMA:
+            break
+    return elegidos
 
 
 def render(temas, generado):
@@ -137,23 +203,24 @@ li p {{ margin: 6px 0 0; }}
 
 def main():
     feeds = json.loads((RAIZ / "config/feeds.json").read_text(encoding="utf-8"))
-    exclusiones = json.loads((RAIZ / "config/exclusiones.json").read_text(encoding="utf-8"))
-    patrones = [(p, re.compile(rf"\b{re.escape(normalizar(p))}\w*")) for p in exclusiones["palabras"]]
-    excluir_url = exclusiones.get("excluir_url", [])
+    reglas = cargar_reglas()
+
+    por_tema = {t: [] for t in reglas["orden"]}
+    tabla = []
+    auditoria = {"EXCLUIDA": [], "DESCARTADA": []}
+    for feed in feeds:
+        stats = {"leidas": 0, "sin_fecha": 0, "excluidas": 0, "descartadas": 0}
+        for item in leer_feed(feed, reglas, stats, auditoria):
+            por_tema.setdefault(item["tema"], []).append(item)
+        tabla.append((feed, stats))
 
     temas = {}
-    tabla = []
-    for feed in feeds:
-        stats = {"leidas": 0, "sin_fecha": 0, "excluidas": 0}
-        items = leer_feed(feed, patrones, excluir_url, stats)
-        temas.setdefault(feed["tema"], []).extend(items)
-        tabla.append((feed["nombre"], stats))
-
-    publicadas = {nombre: 0 for nombre, _ in tabla}
-    for tema, items in temas.items():
-        items.sort(key=lambda i: i["fecha"], reverse=True)
-        del items[MAX_POR_TEMA:]
-        for i in items:
+    publicadas = {feed["nombre"]: 0 for feed, _ in tabla}
+    for tema, items in por_tema.items():
+        elegidos = seleccionar(items)
+        if elegidos:
+            temas[tema] = elegidos
+        for i in elegidos:
             publicadas[i["feed"]] += 1
 
     salida = RAIZ / "docs/index.html"
@@ -161,9 +228,15 @@ def main():
     salida.write_text(render(temas, datetime.now(ZONA)), encoding="utf-8")
 
     print()
-    print("nombre | leídas | sin fecha | excluidas | publicadas")
-    for nombre, s in tabla:
-        print(f"{nombre} | {s['leidas']} | {s['sin_fecha']} | {s['excluidas']} | {publicadas[nombre]}")
+    print("nombre | tema | leídas | sin fecha | excluidas | descartadas | publicadas")
+    for feed, s in tabla:
+        print(f"{feed['nombre']} | {feed['tema']} | {s['leidas']} | {s['sin_fecha']} | "
+              f"{s['excluidas']} | {s['descartadas']} | {publicadas[feed['nombre']]}")
+    for tipo, lineas in auditoria.items():
+        lineas.sort(key=lambda par: par[0], reverse=True)
+        print(f"\n{tipo} — {min(len(lineas), MAX_AUDITORIA)} más recientes de {len(lineas)}:")
+        for _, linea in lineas[:MAX_AUDITORIA]:
+            print(linea)
     print(f"\nEscrito: {salida.relative_to(RAIZ)}")
 
 
