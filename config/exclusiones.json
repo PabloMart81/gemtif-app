@@ -1,16 +1,25 @@
 {
   "_nota": "Exclusiones globales (aplican a todas las fuentes). 'palabras' son raíces (prefijo); 'palabras_exactas' son palabras completas. Sin tildes y en minúsculas. Refleja la lista de exclusiones del Señor (ver 00_master.md).",
   "palabras": [
-    "tiktok", "reels", "viral", "meme", "influencer", "fake news", "desinformaci", "conspiraci", "discurso de odio",
+    "tiktok", "reels", "meme", "influencer", "fake news", "desinformaci", "conspiraci", "discurso de odio",
     "masacre", "descuartiz", "sicari", "asesin", "balacera", "decapit", "homicidi", "feminicid",
-    "guerra", "genocid", "hambruna", "bombardeo", "invasion", "misil", "ucrania", "gaza", "hamas", "hezbol",
+    "guerra", "genocid", "hambruna", "bombardeo", "invasion", "misil", "gaza", "hamas", "hezbol",
     "corrupci", "soborno", "peculado", "hurto", "atraco", "ladrones",
     "pobreza", "indigencia",
-    "polariz", "electoral", "eleccion", "comicio", "psoe", "partido popular", "oposicion",
-    "religi", "vaticano", "iglesia", "papa francisco", "papa leon",
-    "farandula", "chisme", "hollywood", "telenovela", "novela", "reality", "celebridad", "alfombra roja", "grammy",
-    "noticiero", "gran hermano", "masterchef", "carnaval", "desfile"
+    "polariz", "electoral", "comicio", "psoe", "partido popular", "oposicion",
+    "religi", "iglesia", "papa francisco", "papa leon",
+    "farandula", "chisme", "hollywood", "telenovela", "novela", "reality", "celebridad", "alfombra roja",
+    "noticiero", "gran hermano", "masterchef", "carnaval", "desfile",
+    "elecciones presidenciales", "elecciones generales", "elecciones legislativas", "elecciones municipales", "campana electoral", "candidato presidencial",
+    "conflicto armado", "alto el fuego", "ofensiva militar", "ataque aereo", "ataques aereos", "tropas", "rehenes", "crisis humanitaria", "refugiad", "israel", "palestin", "netanyahu", "putin", "kremlin", "zelenski",
+    "romance", "infidelidad", "boda", "ex pareja", "divorcio"
   ],
-  "palabras_exactas": ["robo", "robos", "famosos", "famosa", "famoso", "vox"],
-  "excluir_url": ["/seleccion/"]
+  "palabras_exactas": ["robo", "robos", "vox"],
+  "excluir_url": ["/seleccion/"],
+  "_nota_excepciones": "excepciones_por_tema: la palabra no excluye cuando el tema de la fuente está en la lista.",
+  "excepciones_por_tema": {
+    "guerra": ["Videojuegos", "Economía", "Tecnología", "IA"],
+    "invasion": ["Videojuegos"],
+    "misil": ["Videojuegos"]
+  }
 }

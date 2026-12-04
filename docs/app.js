@@ -214,8 +214,10 @@ function pintarFeed() {
   const lista = filtradas();
   linea.hidden = false;
   linea.innerHTML = `<span class="punto" aria-hidden="true"></span>Actualizado ${esc(textoActualizado(estado.datos.generado))} · ${lista.length} noticias`;
+  const destacada = lista.find((a) => a.imagen && !String(a.fuente).startsWith('Google Noticias')
+    && !/en vivo|minuto a minuto/.test(normalizar(a.titulo))) || lista[0];
   feed.innerHTML = lista.length
-    ? tarjetaDestacada(lista[0]) + lista.slice(1).map(tarjetaCompacta).join('')
+    ? tarjetaDestacada(destacada) + lista.filter((a) => a !== destacada).map(tarjetaCompacta).join('')
     : '<div class="vacio">Sin noticias en este tema por ahora.</div>';
 }
 

@@ -86,8 +86,9 @@ def cargar_reglas():
     return {
         "excluir": patrones_de(exclusiones.get("palabras", []), exclusiones.get("palabras_exactas", [])),
         "excluir_url": exclusiones.get("excluir_url", []),
+        "excepciones": exclusiones.get("excepciones_por_tema", {}),
         "orden": temas["orden"],
-        "prioritarios": temas.get("prioritarios", []),
+        "prioritarios": temas.get("prioritarios", {}),
         "temas": {
             nombre: patrones_de(t.get("incluir", []), t.get("incluir_exactas", []))
             for nombre, t in temas["temas"].items()
@@ -104,12 +105,17 @@ def clasificar(titulo, resumen, link, feed, reglas):
     if fragmento:
         return "EXCLUIDA", f"url:{fragmento}"
     texto = f"{titulo} {resumen}"
-    palabra = palabra_excluida(texto, reglas["excluir"])
+    normal = normalizar(texto)
+    palabra = next((p for p, patron in reglas["excluir"]
+                    if feed["tema"] not in reglas["excepciones"].get(p, []) and patron.search(normal)), None)
     if palabra:
         return "EXCLUIDA", palabra
     if feed["filtro"] == "ninguno":
         return "TEMA", feed["tema"]
     coinciden = [t for t in reglas["orden"] if palabra_excluida(texto, reglas["temas"].get(t, []))]
+    # un tema prioritario solo cuenta en fuentes de los temas de su lista
+    coinciden = [t for t in coinciden
+                 if t not in reglas["prioritarios"] or feed["tema"] in reglas["prioritarios"][t]]
     if not coinciden:
         return "DESCARTADA", "sin tema"
     prioritario = next((t for t in reglas["prioritarios"] if t in coinciden), None)
@@ -164,6 +170,7 @@ def leer_feed(feed, reglas, stats, auditoria):
             "tema": valor,
             "google": google,
             "imagen": imagen_de(entrada),
+            "max": feed.get("max"),
         })
     return items
 
@@ -195,7 +202,7 @@ def seleccionar(items):
         if clave in vistos:
             continue
         vistos.add(clave)
-        tope = MAX_POR_FUENTE_GOOGLE if item["google"] else MAX_POR_FUENTE
+        tope = item["max"] or (MAX_POR_FUENTE_GOOGLE if item["google"] else MAX_POR_FUENTE)
         if por_fuente.get(item["feed"], 0) >= tope:
             continue
         por_fuente[item["feed"]] = por_fuente.get(item["feed"], 0) + 1

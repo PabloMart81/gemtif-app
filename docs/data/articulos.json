@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T08:52:21-05:00",
+ "generado": "2026-12-04T09:14:04-05:00",
  "temas": [
   "Música",
   "Videojuegos",
@@ -12,20 +12,290 @@
  ],
  "articulos": [
   {
+   "id": "dec115da92",
+   "titulo": "The Barbarians of California lanzan edición de “MEGATONS”",
+   "extracto": "La banda californiana expande su aclamado \"MEGATONS\" con material inédito y una nueva versión. La entrada The Barbarians of California lanzan edición de “MEGATONS” se publicó primero en El Cuartel del Metal.",
+   "enlace": "https://cuarteldelmetal.com/noticias/2026/12/the-barbarians-of-california-lanzan-edicion-de-megatons/",
+   "fuente": "Cuartel del Metal",
+   "tema": "Música",
+   "fecha": "2026-12-04T09:10:32-05:00",
+   "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/12/thebarbariansofcalifornia2026largepromo-1200x675-1.webp"
+  },
+  {
+   "id": "5d8bae8be5",
+   "titulo": "The Dead Daisies estrena el sencillo Can I Count On You y anuncia gira europea",
+   "extracto": "La aplanadora del hard rock contemporáneo confirma su esperado regreso discográfico con un potente sencillo y una extensa gira europea que sacudirá el viejo continente. La entrada The Dead Daisies estrena el sencillo Can I Count On You y anuncia gira europea se publicó primero e…",
+   "enlace": "https://cuarteldelmetal.com/noticias/2026/12/the-dead-daisies-estrena-can-i-count-on-you-gira-europea/",
+   "fuente": "Cuartel del Metal",
+   "tema": "Música",
+   "fecha": "2026-12-04T09:10:08-05:00",
+   "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/12/cdm-feat-1796393412-sudiP.jpg"
+  },
+  {
+   "id": "a88d8fc0b7",
+   "titulo": "Los índices europeos suben para despedir la semana",
+   "extracto": "El selectivo español se decanta por las alzas en la sesión tras el dato de empleo en EE UU",
+   "enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
+   "fuente": "Cinco Días",
+   "tema": "Economía",
+   "fecha": "2026-12-04T09:07:42-05:00",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RUDNJFN7GBN4BHQKYG43ZURWL4.jpg?auth=ed97cc5d7135930f1f5605e6bfc7bbc0b6e867860060455fd9cb2a5b24471901"
+  },
+  {
    "id": "caee60d77e",
    "titulo": "Libres 1 y 2 GP Abu Dhabi F1, en directo: Alonso y Sainz hoy en Yas Marina, en vivo",
    "extracto": "",
    "enlace": "https://as.com/motor/formula_1/libres-1-y-2-gp-abu-dhabi-f1-en-directo-alonso-y-sainz-hoy-en-yas-marina-en-vivo-f202612-d/",
    "fuente": "AS",
    "tema": "Deportes",
-   "fecha": "2026-12-04T08:48:02-05:00",
+   "fecha": "2026-12-04T09:05:23-05:00",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I557DH2W4RNUPG2F7OC5BFBDLI.jpg?auth=a037b16b8704a2dd0568285733c5b1e2e6fec83b36f82c9d921dc6a8903d07de"
   },
   {
-   "id": "cfa2ece09d",
+   "id": "9ed15b8b43",
+   "titulo": "El interrogatorio del senado de EEUU a Jensen Huang deja una duda en el aire: en qué posición queda Nvidia ahora",
+   "extracto": "Jensen Huang no ha pasado el mejor mes de su vida. Ha pasado de ser el directivo con el que todos querían hacerse la foto a una piedra en el zapato para altos cargos políticos de y de seguridad en EEUU. Huang recuperó su puesto al frente de Nvidia, pero ahora toca dar las explic…",
+   "enlace": "https://www.xataka.com/empresas-y-economia/interrogatorio-senado-eeuu-a-jensen-huang-deja-duda-aire-que-posicion-queda-nvidia-ahora",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-04T09:04:56-05:00",
+   "imagen": "https://i.blogs.es/1c55de/jensen-huang/1024_2000.jpeg"
+  },
+  {
+   "id": "6e80633c18",
+   "titulo": "Resultados NBA - 5 de Diciembre, 2026 - ESPN Colombia",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zODdPQmtNSl9tQ2RRdFRXcVhqdTBxWnFOSHA3MHpUbmlUTktTYWFCUkk0dmJxa2JhblNWWlNVZ256M21hXzJkQjdxc003VllYazRQNXRzcmlRRFhBV0JFZ0h3dUVsZVRCTU93WHN2bmt6OGs?oc=5",
+   "fuente": "Google Noticias — NBA",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T09:04:02-05:00",
+   "imagen": null
+  },
+  {
+   "id": "72e80dbade",
+   "titulo": "El Banco de Inglaterra pidió prepararse ante la amenaza de la computación cuántica contra la ciberseguridad - Reconquista Radios",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdEZTMVRaZWVZYlEzVVdhSW5rU3lLb3QtUEo5VExoX0Z1bENIY0duOWRUNXJ6eE9xOGxzeklsRnhOdThPalRYNDBLb1ZPQmJyUlUtQnVUTXZNcWJubUNWVjYxYTBlS0RkQVpka2dYbmVjaUdBc0F0cC0xLUY1ZFhLekVaYnRCcndUc1Q4ZkZhWFdXMnBxNTZlT3oza0taMHAyZ2lobmdUYVVoT1hNZFhqdWxERC00UTh6MWF2MFdjS2cxTEtGSm1GcW12ZkxKOWpkaFhYb05UMjZDeUo4TEpLdm5QeTY3cGlCZmc?oc=5",
+   "fuente": "Google Noticias — Física cuántica",
+   "tema": "Ciencia",
+   "fecha": "2026-12-04T09:02:20-05:00",
+   "imagen": null
+  },
+  {
+   "id": "b6bcc75330",
+   "titulo": "Jugó una final de Champions con Arsenal, lo perdió todo y hoy rearma su vida en África: la caída y el regreso de Eboué - TyC Sports",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNnlOTGRxeEFUWGRza3N1TTROejdQYlNHV0lua3k4alRxU01QTkxTUUdjRXlSVFdCclVtYXI3OFJoNGNuRDVKLXFuS2N5dXV0YS1IeUJRVEE1QUdpTHhUU1VCaFN4WjFPdWxKak9aZUt3a25XVHBEN2JGUEJNQnJxTWxZc1ZldWVFNGVLWm9fd2N0VzVhYzM4ekFueGdGSHE4emJHVjJnTF9kd0FTZE52WDMwWmJsMUpkZ0NaVGgyRXoxY0Z6UmlzR1RsajBtcGpMTXczcVFPWE1LaDJjd3NMZDBEUEh3M2ZTZGMyNUVWbzBhVC1nVlpvTEZR?oc=5",
+   "fuente": "Google Noticias — Champions League",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T09:01:51-05:00",
+   "imagen": null
+  },
+  {
+   "id": "2184719914",
+   "titulo": "La NSA pidió a OpenAI y Anthropic frenar investigaciones en criptografía, según NYT - DiarioBitcoin",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVnp0aDFtdGRfMjNsVnBwaS1RVl9HNmw1TFIyb1hPal9Fd2x5ZFRsc05wNG1VcHFtZ0FDSFAzd2xLYnl4eGNTakkyS3VRU3hxYmVlSXM5QWdnQzN6elZpcUQzVXlCS19pWEh4MFk5bm9FSUdYQU5zcGx5S0xWT0swUy05d3F6UDJDMDM1NGxaaUphdUNKeWs4akFGelJTejZVd0UwNUIxUV94NDRKVXB2Q25ILTYzOHhXV2Z6a0d2dUpJczVKdTM0?oc=5",
+   "fuente": "Google Noticias — Laboratorios de IA",
+   "tema": "IA",
+   "fecha": "2026-12-04T09:01:26-05:00",
+   "imagen": null
+  },
+  {
+   "id": "51a3f87db7",
+   "titulo": "Guns of Eschaton es un souls FPS con el responsable de arte de Half-Life, y también un juego que me expulsó",
+   "extracto": "Suelo ser bastante inmune a los resúmenes de una frase de nuevos videojuegos. Después de muchos años analizando títulos y jugando no poco en mi tiempo libre, apenas me dejo convencer por metraje real del videojuego u opiniones de personas cuyo criterio respeto. Sin embargo, cuan…",
+   "enlace": "https://www.vidaextra.com/accion/guns-of-eschaton-souls-fps-responsable-arte-half-life-tambien-juego-que-me-expulso",
+   "fuente": "Vida Extra",
+   "tema": "Videojuegos",
+   "fecha": "2026-12-04T09:00:27-05:00",
+   "imagen": "https://i.blogs.es/2ebf76/guns/1024_2000.jpeg"
+  },
+  {
+   "id": "97dd92b2ed",
+   "titulo": "Norris lidera el último viernes de la F1 2026 en Abu Dhabi con Verstappen cerca",
+   "extracto": "Con unas condiciones mucho más representativas de lo que será la clasificación y la carrera de este fin de semana en el Gran Premio de Abu Dhabi 2026, los pilotos de F1 disputaron la FP2 de Yas Marina practicando tanto las simulaciones de clasificación como las tandas largas pen…",
+   "enlace": "https://es.motorsport.com/f1/news/resumen-resultados-fp2-libres2-abu-dhabi-2026/10880406/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "fuente": "Motorsport.com F1",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T09:00:10-05:00",
+   "imagen": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren-2.jpg"
+  },
+  {
+   "id": "eb74f9ee52",
+   "titulo": "Dónde y cómo ver en vivo y gratis Mavericks vs. Spurs hoy: TV y streaming online de los cuartos de final de la Copa NBA 2026 - Sporting News",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZUxfNl9ONzNYT1ZzeVpKSzF6TzhXd2VUQ09fTFhlQXQzeWdNSWFLdC1sVjNHQUZ6LUZRZVRkNWh0b2JSbHVaWHBtZ2xHSU84SHdhRnpULUtHaTJMeXVsWkU3dVhVNFBWLVVSTW9MZjNzblZ5TUZObUpQSWpjckJhVm5UWk1YOUZLQ2xzck8wR1l5V3l3NTBGWmdhNG84alYtbnd6S2dab3lPNURmUmh4WFRMSVRvX200WnFIVnJBSk1Rb3RfYUE?oc=5",
+   "fuente": "Google Noticias — NBA",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T09:00:01-05:00",
+   "imagen": null
+  },
+  {
+   "id": "4816be25e0",
+   "titulo": "Computación cuántica en 2027: los decodificadores de IA se enfrentan a la prueba del tiempo real - Unite.AI",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVFtMjE0ekhRLXBRSjFvUXpVdlE4djdjYWRDaUx1MFdTaGZELU1panpVVEtRVzdVQXhmWE45Z2tpa3BfRmc2aEdWSWJUM29wcEd0aUEycGVsdnEtNzJWMi1ueFhLclp2NEx3a1BOMHNZNEU1Z2tyNnBuUl9fVFM4X1VXTG5IUGVmcWdWeXNDTQ?oc=5",
+   "fuente": "Google Noticias — Física cuántica",
+   "tema": "Ciencia",
+   "fecha": "2026-12-04T09:00:00-05:00",
+   "imagen": null
+  },
+  {
+   "id": "2a109b168c",
+   "titulo": "Agentes de IA: riesgos y claves para proteger empresas - Infosertec",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWUzTk5GUExRemJBWkg4LTh2WTI1eTZ5LWl0MVRScmc3VzY4by1OdWd1VW9rRzNac3RidkVIVlpXRmVKRUhiaE5ZaXUxYlY0Vm1EQUFqTDBiRWJ3c3FoR1YycjZORmhoVTc1cmhGdFlGNDE2bmpsSTVheU9UenowTnJEWWdZNUg0MWt4RFE5UEpBUm5Mc2ZuMWlydURobkNUQjVKRENZejBzQQ?oc=5",
+   "fuente": "Google Noticias — Agentes y automatización",
+   "tema": "IA",
+   "fecha": "2026-12-04T09:00:00-05:00",
+   "imagen": null
+  },
+  {
+   "id": "abcb0e5a74",
+   "titulo": "Chicago Bears vs Jacksonville Jaguars: por qué el partido de la semana 13 en Soldier Field es imprescindible - DAZN",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZ2ZraXlWRTYycGZUQi10aVRiUjRoZ0ZTLXgtcWZoM2U5NWtLaFZxTEl6SXNWWlpTMnh0OVdBM2lpbzN5SVBzM3VaLU9US1hraC1rLU14dmJhQlR3VUc4VG1yakR3M1lxbmpHUDNpU0dhTGQyX3ZqSXRxZnlSUzFLN2xYbzRINU50TzNhQkRtVVU0bnNOeXJKQU1taFhKQVd1X0FRNjJLMzBwRkNSVzFEaGpHaUxRVTdfQWc3N0Y4RFR4RElfSVJaS253dGdjSTNLaEdnWVhvdEpsWW9PZl9taTUtc0xXc3gzR1BpZW52T0RqbGdiU2VaQkFrZW9fVS1oeUxaY2xTT015eHhfcEVTNFNCa2U?oc=5",
+   "fuente": "Google Noticias — NFL",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T09:00:00-05:00",
+   "imagen": null
+  },
+  {
+   "id": "7fabc38700",
+   "titulo": "Lanzados a por el fichaje de Domantas Sabonis - NBAmaniacs",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRzhaVnEydUlkX3RtWk5wbUJjUk5EQVU1VDBaQzBqekZlVkJqajUzQk5FSzdqb3M4VUZPNkdjMFRUcG9GbkNUVEFQZWtjRThmYVAyRHBWYW04OXN5eXV5aUlicW0xMGt0Uzl1Rl9hMzFUOTNGTWpXWWpieHh4QQ?oc=5",
+   "fuente": "Google Noticias — NBA",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T09:00:00-05:00",
+   "imagen": null
+  },
+  {
+   "id": "2890461742",
+   "titulo": "¿Por qué se desploma hoy la acción de Freedom Holding?",
+   "extracto": "",
+   "enlace": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-freedom-holding-93CH-3953990",
+   "fuente": "Investing.com (es)",
+   "tema": "Economía",
+   "fecha": "2026-12-04T08:57:59-05:00",
+   "imagen": null
+  },
+  {
+   "id": "102f71b32b",
+   "titulo": "Las alegrías del sorteo de Copa",
+   "extracto": "Los equipos agraciados en el sorteo con emparejamiento de los equipos de la Supercopa. Zaragoza, Ávila, Arousa y Reus FC Reddis recibirán a los equipos de la Supercopa, Barcelona, Real Madrid, Atlético y Real Sociedad, respectivamente.",
+   "enlace": "https://as.com/futbol/fotorrelato/las-alegrias-del-sorteo-de-copa-f202612-f/",
+   "fuente": "AS",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T08:56:40-05:00",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5V6JVV3J7ZIO7H4VKWIUVCVZCI.jpg?auth=2b7783af83efeb59d2fed2949b0d4a75f23987ea8d14d8b392e6176512d342a0"
+  },
+  {
+   "id": "1ceed8c55d",
+   "titulo": "Kraken lanza futuros perpetuos sobre acciones individuales regulados en EE.UU.",
+   "extracto": "",
+   "enlace": "https://es.investing.com/news/stock-market-news/kraken-lanza-futuros-perpetuos-sobre-acciones-individuales-regulados-en-eeuu-3953988",
+   "fuente": "Investing.com (es)",
+   "tema": "Economía",
+   "fecha": "2026-12-04T08:54:45-05:00",
+   "imagen": "https://content-media.investing.com/news/LYNXMPEB0M0CA_L.jpg"
+  },
+  {
+   "id": "cbf07c6c34",
+   "titulo": "El gigante que amenaza con arrebatarle a Nico Paz al Manchester United de Pochettino - marca usa",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa0Nta0FMU0FjblROaDRqdHdUM1IxdFVqQXVsM2lOcjJycDltbjVmaEFfMHlfUVlwOUVpd2c5cmM4TDN2dXk1OTllSTBjMmtKQTMzZndMdXJnYUY1VHljYlZlMS04WjZGMGpfZ2lzSGhGX0RReElORGpVY2tUY3BYcXBKWVZlU3NGV0pwa2taLXhZZVQzZFdhalg5dGN6TXZyRTNBM2NKRW5GNUN4dDk4WG00X0tUNjZzNVZGdzdROTBaUdIBxwFBVV95cUxNVTZ3cW5YMDN2VnNTOFZyd0E0TGRUUWs2OFdNaXZDN0xkMER0QzZMSHA3bGFwdW5rZ0s5VTZCZDV1WHVTV0paS0dqS05iNFVRNWU4SnNndGZrQXdxdVBUTGR2QmotZ25iNUNWUHNjdUMwRlZMVUFGMTJOOXNadVVCd3VOOWFnWUNfT2tqM19ldHJaa2cxLW9HUnRJU1JkRGxUczdpRjJINGk5U0hTSm1faDR6Z193RzVWY2lxdGVMWExpcVJzQ2Jr?oc=5",
+   "fuente": "Google Noticias — Premier League",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T08:54:21-05:00",
+   "imagen": null
+  },
+  {
+   "id": "9196f2c8e0",
+   "titulo": "Se unirá Anthropic al índice Nasdaq-100 - Reforma",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4QjZRaTVZbzlNdWE1ckZfTmtZZ3Zvc3pHRUxLSFlHNkVtTmZOSXNfdHNSWlJzT0FZUVdCUDdYZ0hRSFNqTkdPdGNFekZLc05heTczckZTalZobDRJOHB3cHVWUldyRVJRcllCeEhwaUttM1RxQ1IwWFlWaW9vdw?oc=5",
+   "fuente": "Google Noticias — Laboratorios de IA",
+   "tema": "IA",
+   "fecha": "2026-12-04T08:53:37-05:00",
+   "imagen": null
+  },
+  {
+   "id": "8c52d2e7d3",
+   "titulo": "Javier Tebas vincula la irrupción de Lamine Yamal a las restricciones para fichar",
+   "extracto": "El presidente de LaLiga analizó diversos aspectos durante la charla que ofreció en Málaga y analizó la renuncia de San Sebastián al Mundial. Vincula la irrupción de Lamine Yamal al control económico.",
+   "enlace": "https://as.com/futbol/javier-tebas-vincula-la-irrupcion-de-lamine-yamal-a-las-restricciones-para-fichar-f202612-n/",
+   "fuente": "AS",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T08:52:53-05:00",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBCHY5MQABG37EWEYDOW7BY2LA.jpg?auth=9d3fc06dc15b099f683293960892ef30ffe71500eebf088b10c05e8edc136e77"
+  },
+  {
+   "id": "1fa56ae89d",
+   "titulo": "Las acciones de Freedom Holding se desploman tras cargos de la SEC por fraude",
+   "extracto": "",
+   "enlace": "https://es.investing.com/news/stock-market-news/las-acciones-de-freedom-holding-se-desploman-tras-cargos-de-la-sec-por-fraude-3953985",
+   "fuente": "Investing.com (es)",
+   "tema": "Economía",
+   "fecha": "2026-12-04T08:52:35-05:00",
+   "imagen": null
+  },
+  {
+   "id": "96c5ecd3bd",
+   "titulo": "IRON MAIDEN – XCITER – GOTHMINSTER",
+   "extracto": "No hay un disco nuevo de IRON MAIDEN en ciernes. Lanzamiento de XCITER; banda de los ex – DOKKEN George Lynch y Mick Brown. GOTHMINSTER en Vitoria. La entrada IRON MAIDEN – XCITER – GOTHMINSTER se publicó primero en WWW.RAFABASA.COM - Noticias en español sobre la música METAL y…",
+   "enlace": "https://www.rafabasa.com/2026/12/04/iron-maiden-xciter-gothminster/",
+   "fuente": "RafaBasa",
+   "tema": "Música",
+   "fecha": "2026-12-04T08:52:23-05:00",
+   "imagen": "https://www.rafabasa.com/wp-content/uploads/2026/01/iron_maiden2025_11_500x267.jpg"
+  },
+  {
+   "id": "a68823f43a",
+   "titulo": "OpenAI frena en US$50.000M y queda 20% bajo su meta - El Ecosistema Startup",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbkJsUHV1OHczMURHb1p4ZjRMRTZIM2oybS1maklwcThyRF9KRUFyb2JyS3lSSHNfeDJva0JIMlVEaS03QUNrTXgtSDZiZWtGRnVOcGVYa1VaT1pxUUFqc2VsOUtfY1J3bl9HcGtqZXRXMHR0clp4MTN5SFl4ZVhKalhxZU1RdUE?oc=5",
+   "fuente": "Google Noticias — Laboratorios de IA",
+   "tema": "IA",
+   "fecha": "2026-12-04T08:51:37-05:00",
+   "imagen": null
+  },
+  {
+   "id": "874f9e7134",
+   "titulo": "¿Por qué se dispara hoy la acción de Trade Desk?",
+   "extracto": "",
+   "enlace": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-trade-desk-93CH-3953980",
+   "fuente": "Investing.com (es)",
+   "tema": "Economía",
+   "fecha": "2026-12-04T08:49:08-05:00",
+   "imagen": null
+  },
+  {
+   "id": "8140207e04",
+   "titulo": "¿A qué riesgo regulatorio se enfrenta Nvidia tras el testimonio de Huang en el Senado?",
+   "extracto": "",
+   "enlace": "https://es.investing.com/news/stock-market-news/a-que-riesgo-regulatorio-se-enfrenta-nvidia-tras-el-testimonio-de-huang-en-el-senado-3953981",
+   "fuente": "Investing.com (es)",
+   "tema": "Economía",
+   "fecha": "2026-12-04T08:49:05-05:00",
+   "imagen": "https://content-media.investing.com/news/moved_LYNXNPEMAG1HA_L.jpg"
+  },
+  {
+   "id": "aaefd0dcb0",
+   "titulo": "¿Por qué sube hoy la acción de Farmland Partners?",
+   "extracto": "",
+   "enlace": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-farmland-partners-93CH-3953978",
+   "fuente": "Investing.com (es)",
+   "tema": "Economía",
+   "fecha": "2026-12-04T08:48:21-05:00",
+   "imagen": "https://content-media.investing.com/news/LYNXMPEDAF0IH_M.jpg"
+  },
+  {
+   "id": "6f3bcb7f81",
    "titulo": "\"Son niños traumatizados\": la teoría de Toto Wolff con los pilotos de F1",
    "extracto": "En las últimas semanas se ha hablado y escrito muchísimo —demasiado, según Charles Leclerc — sobre las tensiones internas en el equipo Ferrari en la Fórmula 1. El director del equipo, Frédéric Vasseur, ha insistido en repetidas ocasiones en que las ambiciones individuales nunca…",
-   "enlace": "https://es.motorsport.com/f1/news/la-teoria-de-toto-wolff-para-gestionar-a-los-pilotos-de-f1-son-ninos-traumatizados/10880415/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "enlace": "https://es.motorsport.com/f1/news/teoria-toto-wolff-gestionar-pilotos-ninos-traumatizados/10880415/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
    "fuente": "Motorsport.com F1",
    "tema": "Deportes",
    "fecha": "2026-12-04T08:47:41-05:00",
@@ -52,13 +322,13 @@
    "imagen": "https://mariskalrock.com/wp-content/uploads/2025/11/fito-fitipaldis-santander-2025-03-jose-antonio-fernandez-dest2.jpg"
   },
   {
-   "id": "3045f9da5b",
-   "titulo": "AMD implementará la renderización mediante redes neuronales FSR Diamond en sus tarjetas gráficas de próxima generación. - GameGPU",
+   "id": "eecb55f14a",
+   "titulo": "La carrera por los playoffs de la NFL está camino a su punto álgido. Esto es lo que hay que tener en cuenta esta semana 13 - CNN en Español",
    "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSXZnVVo5OFVSak5UeTBrREw5c3FubUxpX2sxM205QjZVWW9QNUJDUFd4R1R1aTlQWjNDdTdZYzBtWFpCOWItb2tsTmhhTmdoaF9NZVhGZ3ROdU5HY1V0Ny1aT2tuejNYN1g3enhZVXNLUjJwUDZhYmt2aWFKM3p5YzNCUDBNaUR0Q0U2eVpPN19ocWdaSGlIMmJFaDhDU19Bdi1scEZybHV1d294TVhGLV81dk1WUDZybUJXX2RR?oc=5",
-   "fuente": "Google Noticias — Modelos y redes neuronales",
-   "tema": "IA",
-   "fecha": "2026-12-04T08:42:59-05:00",
+   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTFpjZVRrMmM4ZHVQOGhHWjNqX2dTRkZTWmNNXzI1WFRkNDJNQk5ieDVGTV81UlFCX1BqMFlBMkRHOG1XUUVJUnN2SkRLTnRIZEVYOVhaaTVTRDBwVjMwRGVneEl1aE90anNlNXkyb0V0MHVQNXlOOVBaWTVjNDh3cDJuSGstZ0FwaEE?oc=5",
+   "fuente": "Google Noticias — NFL",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T08:45:00-05:00",
    "imagen": null
   },
   {
@@ -70,16 +340,6 @@
    "tema": "Internacionales",
    "fecha": "2026-12-04T08:42:25-05:00",
    "imagen": "https://i.blogs.es/175cdf/pexels-distelapparath-3044470/1024_2000.jpeg"
-  },
-  {
-   "id": "903b711300",
-   "titulo": "Protagonist en Evercore ISI HealthCONx: amplitud de pipeline y validación",
-   "extracto": "",
-   "enlace": "https://es.investing.com/news/transcripts/protagonist-en-evercore-isi-healthconx-amplitud-de-pipeline-y-validacion-93CH-3953965",
-   "fuente": "Investing.com (es)",
-   "tema": "Economía",
-   "fecha": "2026-12-04T08:41:02-05:00",
-   "imagen": null
   },
   {
    "id": "8603ffc9c6",
@@ -102,54 +362,24 @@
    "imagen": null
   },
   {
-   "id": "b62e401385",
-   "titulo": "DA Davidson sube el precio objetivo de SentinelOne a 27 dólares",
+   "id": "164224a15b",
+   "titulo": "MLB: Padres amarraron a contratos de Ligas Menores a tres peloteros con experiencia en Grandes Ligas antes del lockout - Al Bat",
    "extracto": "",
-   "enlace": "https://es.investing.com/news/analyst-ratings/da-davidson-sube-el-precio-objetivo-de-sentinelone-a-27-dolares-93CH-3953963",
-   "fuente": "Investing.com (es)",
-   "tema": "Economía",
-   "fecha": "2026-12-04T08:38:01-05:00",
-   "imagen": "https://content-media.investing.com/news/SentinelOne_800x533_L_1625122871.jpg"
-  },
-  {
-   "id": "f3b09b5100",
-   "titulo": "DA Davidson recorta el precio objetivo de Blue Bird a 64 dólares desde 91 dólares",
-   "extracto": "",
-   "enlace": "https://es.investing.com/news/analyst-ratings/da-davidson-recorta-el-precio-objetivo-de-blue-bird-a-64-dolares-desde-91-dolares-93CH-3953961",
-   "fuente": "Investing.com (es)",
-   "tema": "Economía",
-   "fecha": "2026-12-04T08:37:34-05:00",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc0lVazRSTm5jZHBybGJhY2Q1U3lqNUZDTXRIQmo1T3NNSGt1Y3ctV2NFYjFvdjEyOE1OU3FadS1xX0c2UGtGMTJadFk1QXU1Snp6clRGX2doUFd4THFGeFk0MXhXeE1qekYwci1HMVVwR05XdEoxcXVpMmZWdTZvQmNURDhxYU5EUXRFd1J2YjN3STVlQzM2SUJlZl90ZWRlZ08xanZiMWlfSGkyRUJuYTNxVUZFdzdXWWJ6YUJZVUZlUVNnbVNfcktqWUl1bnREZHhweVhXUVVMYjZDeFM4clhPXzFRaVAyNG1WcXRnV1pWQk5f0gH6AUFVX3lxTE85c3N1UUNyV29IYkdOb2pQSmVaOE5Dd1oxTjJKdzhrN2dXcUxKQ1dScEtDZTIxdk5LSm83OEhZY0w1Rlg5ZnRQOWQtSk9GMXUyOWhTSVF1THZ4Q3hqUzgwQUVSQlhLSzh2WWc0N2c4QlV0eS1QU0FET3Z3ZVBYeXN2NFdTNHRiZjVHMFVtdHdDSVVGeUc3TUt4OWxVSVdoZFZ6Y2Q1cVZ3Y1F0Wmd0VnktLS02S3JWbTlKcDZiOW5TWjhJV1VMZTlZd3ZSdGdoMUVxWHpiZk56YTd4Vmx2WmY0ekFfak9HTlQ4NmIzZFAyOXR5Y1k2bVo3NGc?oc=5",
+   "fuente": "Google Noticias — MLB",
+   "tema": "Deportes",
+   "fecha": "2026-12-04T08:37:00-05:00",
    "imagen": null
   },
   {
-   "id": "b7a937a206",
-   "titulo": "El presidente de NUBURU defiende el acuerdo con Tekne y destaca reducción de deuda",
-   "extracto": "",
-   "enlace": "https://es.investing.com/news/company-news/el-presidente-de-nuburu-defiende-el-acuerdo-con-tekne-y-destaca-reduccion-de-deuda-93CH-3953960",
-   "fuente": "Investing.com (es)",
+   "id": "185c44e0fa",
+   "titulo": "El mercado laboral de Estados Unidos se estancó en un noviembre marcado por las elecciones y la festividad de Acción de Gracias",
+   "extracto": "Las empresas destruyeron 6.000 puestos de trabajo. La tasa de desempleo cae ligeramente al 4%, una décima menos",
+   "enlace": "https://elpais.com/economia/2026-12-04/el-mercado-laboral-de-estados-unidos-se-estanco-en-un-noviembre-marcado-por-las-elecciones-y-la-festividad-de-accion-de-gracias.html",
+   "fuente": "Cinco Días",
    "tema": "Economía",
-   "fecha": "2026-12-04T08:37:33-05:00",
-   "imagen": "https://content-media.investing.com/news/LYNXMPEM4L1MC_150x108_S.jpg"
-  },
-  {
-   "id": "e82df72b69",
-   "titulo": "Akanda fija una oferta de acciones preferentes por 12.000 millones de dólares con Univest",
-   "extracto": "",
-   "enlace": "https://es.investing.com/news/company-news/akanda-fija-una-oferta-de-acciones-preferentes-por-12000-millones-de-dolares-con-univest-93CH-3953959",
-   "fuente": "Investing.com (es)",
-   "tema": "Economía",
-   "fecha": "2026-12-04T08:37:19-05:00",
-   "imagen": "https://content-media.investing.com/news/LYNXMPEM3718V_1200_L.jpg"
-  },
-  {
-   "id": "ccc3a8ba39",
-   "titulo": "Cripto-crash: Intento de rebote tras el desplome de 2 dígitos; qué esperar",
-   "extracto": "",
-   "enlace": "https://es.investing.com/news/stock-market-news/criptocrash-intento-de-rebote-tras-el-desplome-de-2-digitos-que-esperar-3953958",
-   "fuente": "Investing.com (es)",
-   "tema": "Economía",
-   "fecha": "2026-12-04T08:36:27-05:00",
-   "imagen": "https://content-media.investing.com/news/Cryptocurrencies_800x533_L_1556528163.jpg"
+   "fecha": "2026-12-04T08:34:57-05:00",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VAKVEAIVF5LETPWOTCASHRW27U.jpg?auth=0bca1846cbeca2b9f43866dd0c4506f0e930e2aed85dbb8323ad05b0492429e4"
   },
   {
    "id": "7d286f04b4",
@@ -182,43 +412,13 @@
    "imagen": null
   },
   {
-   "id": "e62ec01f5b",
-   "titulo": "Flick aprieta a Jesse Bisiwu - MARCA",
+   "id": "d278407d1a",
+   "titulo": "5 pasos para escalar más allá de los pilotos de IA generativa en la fabricación - IBM",
    "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaG9icjBUbFdrT0hoQ2RnbkxZQ1c2YU5hVXZYRXFhMkhaM25zZDY4R0c2b3VyRmRXekNiaWRFRks3b3FqMVdXNnFULU5uQ1QyUDdGRFhINkhUQzZuSmJsUW9fUkF1d3NwUmhIOGdlRzJ5UXRlUFk1WS1hR1RlbVRUbHlpdGdaV3FB?oc=5",
-   "fuente": "Google Noticias — Champions League",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T08:29:56-05:00",
-   "imagen": null
-  },
-  {
-   "id": "762bd1a7cd",
-   "titulo": "El primer fichaje que Mauricio Pochettino quiere para rescatar al Manchester United: ya lo conoce - marca usa",
-   "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRHcxbm9GVE1uQldzbGxFMGN4ZTRUQTR2a1ZOaEFLVkZwSklVdml3eklMZGxneGtDNUwzTWNmRW15bEs1dXZMeGRzdHBBVDl5RG9OTmdLZVFaRTd6V2U2bEM1OVY1bkVpVmtWNnAxamUyY3BkZnFfZE5zNEFHQ09TSUR3bEw5eTlEVEpobkNPVUxiWnVSSFUtcmRvYU1yZC1ubXN2Qm5vWlFtZDlJV2stYXhEeGtja3VVbXQzM1E2YW5vTFJzZ183SWlkWEFBX0HSAdQBQVVfeXFMTzNCZlY2Q21QRGEyRnFBSFk5X0tETmx6WnJaSnVjWVJsblEtNzhReWNSaDR1SEQxV3FxMVc4VnhOa3hoY09pNExldWlrWU9Va1lXQlY2VmdZNlhtSGF1emFWRGJyc1R3cHNLZHVRVmcyX0cwV2dyLTEyXzZ5QzlDdG1lT0Zid2NmYzdHdmx6SWhYUElfcGtvUi12bi1RY2FMMUpRQlFucG9PSWtlMkxDM1lOb3dYUzYwRW9iODFuRURseEszV2pkSHdKR2F5WGpIOERKYUM?oc=5",
-   "fuente": "Google Noticias — Premier League",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T08:29:32-05:00",
-   "imagen": null
-  },
-  {
-   "id": "8b2e8c268d",
-   "titulo": "Klay Thompson se volvió el tercer máximo triplero de la NBA - TyC Sports",
-   "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbXhkMk1CYmFzajZqNkFBUERiZkFiWThqRVdoaXBVS3dZOVFLODR1R015UDBFZnhFa3p0WndOaUd1QTQ1alh3bU1aTk9ONHdMMEMxODNNWjdSVklBLUVqOEhzSUdWN2xJcV95dGg4WnZxTkU2LTVLQU9VODBvNGUtcS1ZMXRlWC1LMkZiT0VkbWVhWmowUGtUOVlhR2RsaDM4RTQwTXlOOHViQ1RsdjdnXzNyTkNsbElzSXc?oc=5",
-   "fuente": "Google Noticias — NBA",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T08:26:58-05:00",
-   "imagen": null
-  },
-  {
-   "id": "0aff2b387a",
-   "titulo": "Ulta Beauty es el primer socio minorista de belleza de la NFL después de las ganancias del tercer trimestre. - Quartz",
-   "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENjVUUS1TQlNoUGdJLTNNeUlfT0gxeS1BQTFMbm92aXpyYzQ3bmJiZkJna0RkWldxUkxHYTFMTm8wdnhMV1JIVXJNZEw3d1pGalV6QmRuLUJQWmNFVk5rN2lCVW1WVFp5YnhBNUEwLWg1NnpRVXRz?oc=5",
-   "fuente": "Google Noticias — NFL",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T08:24:19-05:00",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHVoY3RqOGZDNUZWSlUxOEVUVWtYUFI0TlRnbGg4ZTJHV0d4aURJSEtRNEU4dm1leEFrV0t2OUtQbjNvalFUN2tseC0wNFlqOE53TDI0QmlyWjZaWHRLNER1ZkY0R044NUpxazgyT1c3RXo5OGhXdXFHLV9Ia05VWXp0c2JfWWdac1VsWkRmUEZKVXBtNmpoMG1pRGY?oc=5",
+   "fuente": "Google Noticias — Agentes y automatización",
+   "tema": "IA",
+   "fecha": "2026-12-04T08:28:02-05:00",
    "imagen": null
   },
   {
@@ -230,26 +430,6 @@
    "tema": "Música",
    "fecha": "2026-12-04T08:21:45-05:00",
    "imagen": "https://mariskalrock.com/wp-content/uploads/2026/10/Lost-Wingman-promo-mach-2-dest2.jpg"
-  },
-  {
-   "id": "46af980c8e",
-   "titulo": "LeBron James va directo a por su segunda Copa de la NBA - OkDiario",
-   "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUEpYelpTcTNJbFZyaXUzRW5fblZSSkIwWEVST3lub2tVWVdSYkhkQS11M0t3VGdRMXlMR0NnOFJkUVF6T3prbExwdzhfTVlraEhLRVIwLTBsRGd5NFRTN0lDQzV2Vy1fdmVRanFISnBmcHVHNXBOVXllZ0R3cVNWU3lZa3Z3Z9IBiwFBVV95cUxQQ0hXb0dVa2FOWjRDR2Q1enp3TGhRM25CY1Q3WUwxNjlkeVEyb0RRZW9WSnVhQmRTcEh3N1NXUUh0RTRvYTEwdnlkajI3RTNROVhnTm5KX0dWU1VjM1FnOFNGREVQdElGRkhfN3k3UDRWUkswMzcxa0dhbTlDdUxPTG85Z2ZTdnVMT25J?oc=5",
-   "fuente": "Google Noticias — NBA",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T08:21:02-05:00",
-   "imagen": null
-  },
-  {
-   "id": "0585a86c3a",
-   "titulo": "¿Cuándo fue la última victoria del Manchester United? - Sports Illustrated",
-   "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcEZ5R3FBMHhoZnZ6ZDlqcTlpVG1PbUpEVS12VUtQTnYxMnk0MVFaYk41TFlDMmtmMFFXRy05NnZXUWo5OTVGel82TlNGSXpqVHl3ZmVYYURIX1g5bmVUQ0hNb3FlR1VNSG9mZU8tMHFZbktQeUlmZ2pKSXFSNGRJRVJn?oc=5",
-   "fuente": "Google Noticias — Premier League",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T08:18:05-05:00",
-   "imagen": null
   },
   {
    "id": "7862ccb34d",
@@ -272,23 +452,23 @@
    "imagen": "https://media.vandal.net/m/23/239908/metroid-ravenous-20269109283812_19.jpg"
   },
   {
-   "id": "aae0deb7ca",
-   "titulo": "Trevor Bauer recomienda a jugadores de la MLB emigrar a la Liga Mexicana - Momento Deportivo RD",
+   "id": "8298ac7b08",
+   "titulo": "El tráfico de la IA generativa en Internet se multiplicó por cinco en 18 meses - iProfesional",
    "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWnRpZFc5cGZRRmJxX2FEX2JKRU1sdXFUVDRZNUZxc01BT1F2ZUxSUTFfWkUtLUZEcEJQdmxfS0plWmxXMlk3R3RNQkZCY3IwcHl6OXhlc2NGVmpvSjZPcHZScDh2TWpiRTltaUphZnlHek4xNUNwc2ZiWUNmX0hNMXRPa21nNEZmS1RqekxEUU41SzBRM21IQjRWcWN0dmNDOGowcS03TQ?oc=5",
-   "fuente": "Google Noticias — MLB",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T08:11:27-05:00",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUx3b2p3TVhQMk13NkRlT0R5NzNQRTZ3UmtsVEJJSFdrdGdHeERNU2xJM1RPMGp2LWRwelRJMEVydzVxUm9zclg1WWI0cHpEWlJYZGFuTXJlNEJoQWFUeFJnQkNrVHRWeFJmU2dHS3NKRHFzRkhETUJjX3ZhNTBvRUQxS3hEUVpZRG1jelB5OGJUc0F2M3ZzOTJ3OVp0dHRRMndZQW01TXl1SVJINkRDR1BGTjR4YjFqTkRPaEhVNC0tRWvSAcgBQVVfeXFMT3F2RXJKMGVqOFhWTGxuZDJGWDRTTU16ZG8tU3BhQnphLXFQZzJOUzlsSVRTS05Qa0JDMFVTcko0M3ZvQlpKQ2dWVF9tUm1CamRQMnd1cWNZbmk2UDhBQ3h2UTVxZGFwTEowVXBQajZaNGRpTXplU3drMF9TakE2VWtmVkRvVmZlZDZwRkdlRzdlYi1RdS0yUXl2aG5EWGpYTjBleV9ncDUwOHoyWVhiNDJnZGZSUVhFSTR2VXgxdlZ4SC1TSFRxMnU?oc=5",
+   "fuente": "Google Noticias — Agentes y automatización",
+   "tema": "IA",
+   "fecha": "2026-12-04T08:07:00-05:00",
    "imagen": null
   },
   {
-   "id": "5b6049e89d",
-   "titulo": "El United, de mal en peor - Diario AS",
+   "id": "7cc572871e",
+   "titulo": "Acuerdo presupuestario global reactiva organismo encargado del cambio climático de la ONU - HolaNews",
    "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aOFgtcl9OOC00ajBJeHlZdzk1bUtGQTlaOTNCdlZvWExjdHAyUGZNbUJpNGxFT01aaXlCX3ViZWpHeVZPbmxjVDNWNGhXOW0tbXlGdlppemgxV0tJTWstOXdpVm5kQ0U4SEFIcmMxcVNPdHNkblNqV3RZd9IBjwFBVV95cUxPczNSdVJGRXlXUEdhaUl1c3I4NFh6YWNCRHI4TmhNcmV0amZnZVNCN3lMcE9jTU1lLVgxMDA2RkI0eXY3WVpGeVdfY2xUVmZPS3VhYy0ydkhpbmFxclRxbURKSDZvNXJmYlpWdndyc2FNZUFKdTZFVi1pVTlxUmVrRk95cW1mOGFuanhQWEY1SQ?oc=5",
-   "fuente": "Google Noticias — Premier League",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T08:04:45-05:00",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGZHc3JDVFFfZV9IMnRSS1VWWW02X1JaLW9KVy1ELUd0b1BYN1ZhVnBFcGF2SlpFUDQ5T1l1aHUxWkZ4UzFtVDEzbUVPLWJndnI0b3lpQXhxREZXYWd3Rjk0V2loS3BXNDBFYTdZNW4zT0U3T3Z5UUFlSWlPRkZYMTNXb0pZMERkRFZ2ekJQdHN0ZVB5Y256eUNGTk5pTmtVNUNDdUxyMUxxTldqbzJobA?oc=5",
+   "fuente": "Google Noticias — Organismos internacionales",
+   "tema": "Internacionales",
+   "fecha": "2026-12-04T08:06:37-05:00",
    "imagen": null
   },
   {
@@ -362,16 +542,6 @@
    "imagen": null
   },
   {
-   "id": "9a2fd0b504",
-   "titulo": "Schalke y Dortmund, dos realidades opuestas y una misma urgencia",
-   "extracto": "Tras encajar ocho goles ante el Paderborn, el Schalke intenta recomponer su vestuario. El Dortmund, líder de la Bundesliga, tampoco llega en su mejor momento. El derbi del Ruhr regresa en el momento más incómodo.",
-   "enlace": "https://www.dw.com/es/schalke-y-dortmund-dos-realidades-opuestas-y-una-misma-urgencia/a-80139725?maca=spa-rss-sp-all-1122-rdf",
-   "fuente": "DW Español",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T07:56:00-05:00",
-   "imagen": null
-  },
-  {
    "id": "441f7eac6d",
    "titulo": "Hackers ligados a Irán roban datos de reclusos y envían amenazas de bomba a cárceles de EU - El Economista",
    "extracto": "",
@@ -379,16 +549,6 @@
    "fuente": "Google Noticias — Ciberseguridad",
    "tema": "Tecnología",
    "fecha": "2026-12-04T07:54:13-05:00",
-   "imagen": null
-  },
-  {
-   "id": "05e87d9e14",
-   "titulo": "Hansi Flick: \"Lamine es joven y aún no interpreta bien sus sensaciones con las lesiones\" - MARCA",
-   "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDdxLTd4ZlhsYjRZaDktN3JBVGVTOWk0ZjY2cm9DZXI4cDBKU0t0VUp5YWlOREV3ZXQzOHNPdWtxVmJCeUp2ZHNRWElOT2NhM1BjV1RhOXVVVEZkbXc0SW12Z1NYenRVQU4tVGhqZU94MWZYbC01UnRybG9BaWhUeVFuNnlnbW5SSEhteE1kX21EelBGa1JMQmRJOHJtN1VUUngwUVBKYTBsMzV1RV9DTG5zb2lUQ2pFVkNucdIBvAFBVV95cUxQeVQwb3o4eVhFTkVadXJVejVEdW9mQzN5QnJjX3NTZE1OMVNOdWZEeEVJdVJUVmNnN0RsRXZZeXpGRVppYUpCd3M1VndiY0N6MVdEZlpmd19HUEZlaHpsV19TRXdMeURMX1ZyU0Z2NzhPOFQ1X0ctWi1hcFNxcnNERXc0WENXWVdOcVRqQmVVMEQweGlQR3ZhNFV4b2FIbklRSXp1ZXY2NTg0RGNLaElnRE9zNEEwdHp2VjBTQw?oc=5",
-   "fuente": "Google Noticias — Champions League",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T07:53:48-05:00",
    "imagen": null
   },
   {
@@ -432,16 +592,6 @@
    "imagen": null
   },
   {
-   "id": "9830b81713",
-   "titulo": "Los Cavaliers frenan a los Bulls y ponen fin a su mala racha - VAVEL.com",
-   "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOThmRXhmTVcwUGxVRVNuakJvSHM4Z2t5QVZBSENwbzRXT3UtMzI5em1QOW9naTNjYm9wNTZaRkJpMFV3Zk1vRm15NHpkZVlLWmxSWDVheUZuTWh1SEVrUmlvQnRtcDVkQWtCVWVUVEwxb1VDR3U0UzYweGJYOUl5TlZ5YTBPN0tzdlhDd0ZibklCRWpTOWRBYXJQbDczQV9VMWdVbndycl9aOXJyc3pWeklsa1ZwZHU0VE1zeUdzckNLZw?oc=5",
-   "fuente": "Google Noticias — NBA",
-   "tema": "Deportes",
-   "fecha": "2026-12-04T07:43:48-05:00",
-   "imagen": null
-  },
-  {
    "id": "7dba30d078",
    "titulo": "Los turistas británicos y estadounidenses alegran las cuentas de las hoteleras en el cierre de 2026",
    "extracto": "La devaluación del euro frente a otras divisas ayuda a compensar la debilidad de otros grandes mercados emisores como Francia o Alemania",
@@ -462,16 +612,6 @@
    "imagen": "https://mariskalrock.com/wp-content/uploads/2026/12/the-cruel-intentions-dest2.webp"
   },
   {
-   "id": "a88d8fc0b7",
-   "titulo": "Los índices europeos suben para despedir la semana",
-   "extracto": "El selectivo español cotiza en tablas mientras crecen las expectativas de una Fed más dura antes del dato de empleo en EE UU",
-   "enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
-   "fuente": "Cinco Días",
-   "tema": "Economía",
-   "fecha": "2026-12-04T07:32:25-05:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RUDNJFN7GBN4BHQKYG43ZURWL4.jpg?auth=ed97cc5d7135930f1f5605e6bfc7bbc0b6e867860060455fd9cb2a5b24471901"
-  },
-  {
    "id": "77fa4aa396",
    "titulo": "China quiere evitar que nos enamoremos de robots humanoides - Gizmodo en Español",
    "extracto": "",
@@ -490,6 +630,16 @@
    "tema": "Videojuegos",
    "fecha": "2026-12-04T07:30:27-05:00",
    "imagen": "https://i.blogs.es/b2e51a/fool-night/1024_2000.jpeg"
+  },
+  {
+   "id": "92671ee527",
+   "titulo": "Victoria’s Secret se desploma en Bolsa tras no cumplir las previsiones de beneficios por primera vez en años",
+   "extracto": "La famosa firma de ropa interior revisó a la baja su previsión de ingresos para el ejercicio fiscal",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/victorias-secret-se-desploma-en-bolsa-tras-no-cumplir-las-previsiones-de-beneficios-por-primera-vez-en-anos.html",
+   "fuente": "Cinco Días",
+   "tema": "Economía",
+   "fecha": "2026-12-04T07:30:08-05:00",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3YJ6PPDIOND3NBKHLDMNCOBHUM.jpg?auth=5b8718131224cea3ec53d6c4947bcfc43eed81178c96266e9745d78dc9fd5144"
   },
   {
    "id": "fca133c779",
@@ -562,16 +712,6 @@
    "imagen": "https://media.vandal.net/m/12-2026/4/20261241374973_1.jpg"
   },
   {
-   "id": "cf1a0d1290",
-   "titulo": "Carteras Master CaixaBank, invierte de la mano de expertos",
-   "extracto": "Mercados cada vez más complejos requieren de la ayuda de profesionales con capacidad de reacción y de diseño de estrategias para cada perfil de inversión. La diversificación de activos permite minimizar riesgos y ampliar oportunidades",
-   "enlace": "https://cincodias.elpais.com/extras/2026-12-04/carteras-master-caixabank-invierte-de-la-mano-de-expertos.html",
-   "fuente": "Cinco Días",
-   "tema": "Economía",
-   "fecha": "2026-12-04T07:08:22-05:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HJC2UWTZSNEQPN5TQBM2CBHSQ4.jpg?auth=a295f9ca6a45b09374b932204363b2d778db6454aa92d38537f272d1b22c1acf"
-  },
-  {
    "id": "da8dbdaa89",
    "titulo": "BBK Legends Bilbao pone fecha a las dos jornadas de su edición de 2027",
    "extracto": "BBK Legends Bilbao, el festival que nos ha hecho disfrutar en tierras vizcaínas de leyendas de la talla de Chris Isaac, Beat con Adrian Belew y Tony Levin, Alan Parsons, Blue Öyster Cult, Deep Purple, The Cult o Status Quo, ya tiene confirmadas las fechas en las que se celebrará…",
@@ -590,26 +730,6 @@
    "tema": "Videojuegos",
    "fecha": "2026-12-04T07:00:28-05:00",
    "imagen": "https://i.blogs.es/417b1f/1000000193/1024_2000.jpeg"
-  },
-  {
-   "id": "a968e94a40",
-   "titulo": "Alexa en España en 2026: del Mundial a Alexa+, así ha cambiado el uso del asistente de Amazon",
-   "extracto": "Algo muy importante para la compañía es la llegada de Alexa+ y sus nuevos dispositivos, donde destaca una nueva gama de tablets con Android.",
-   "enlace": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-04/alexa-uso-espana-2026.html",
-   "fuente": "Cinco Días",
-   "tema": "Tecnología",
-   "fecha": "2026-12-04T07:00:00-05:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZP2RJANFHNCJVCY4ALGFHLQP7Q.jpg?auth=50393bc9675b5291a2d2faa1b3f9f0b20f25c1f345f8fce1b7fa10691dc32537"
-  },
-  {
-   "id": "5b25fed84b",
-   "titulo": "\"Es más barato que dar servicio a 6 millones de camiones eléctricos\": Mercedes recorre 600.000 kilómetros con hidrógeno y ya prepara su despliegue",
-   "extracto": "La batalla entre el eléctrico y el hidrógeno gana relevancia en el transporte pesado. Con una Unión Europea decidida a descarbonizar el transporte, pesado y ligero, la duda ahora es qué camino tomar. Hay empresas que tienen claro que el futuro es completamente eléctrico. Otras,…",
-   "enlace": "https://www.xataka.com/movilidad/barato-que-dar-servicio-a-6-millones-camiones-electricos-mercedes-recorre-600-000-kilometros-hidrogeno-prepara-su-despliegue",
-   "fuente": "Xataka",
-   "tema": "Economía",
-   "fecha": "2026-12-04T06:56:38-05:00",
-   "imagen": "https://i.blogs.es/6134f9/25dt240_025/1024_2000.jpeg"
   },
   {
    "id": "cd609f52b2",
@@ -652,26 +772,6 @@
    "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/12/gothminister-en-vitoria-we-are-all-demons-tour-2027-portada.jpg"
   },
   {
-   "id": "8814336471",
-   "titulo": "North lanza su nuevo album Królestwo we krwi a través de Pagan Records",
-   "extracto": "La banda polaca de black death metal North publica su primer álbum de larga duración en 15 años, titulado Królestwo we krwi. La entrada North lanza su nuevo album Królestwo we krwi a través de Pagan Records se publicó primero en El Cuartel del Metal.",
-   "enlace": "https://cuarteldelmetal.com/cd-review/2026/12/north-lanza-su-nuevo-album-krolestwo-we-krwi/",
-   "fuente": "Cuartel del Metal",
-   "tema": "Música",
-   "fecha": "2026-12-04T06:41:58-05:00",
-   "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/12/north-lanza-su-nuevo-album-krolestwo-we-krwi-portada.jpg"
-  },
-  {
-   "id": "2a6ecc9794",
-   "titulo": "Reino de Hades estrena su cuarto álbum de estudio titulado Simbiosis",
-   "extracto": "La banda Reino de Hades publica Simbiosis, un disco que entrelaza el heavy metal y el folk con colaboraciones de Ronnie Romero, Narci Lara y Xana Lavey. La entrada Reino de Hades estrena su cuarto álbum de estudio titulado Simbiosis se publicó primero en El Cuartel del Metal.",
-   "enlace": "https://cuarteldelmetal.com/noticias/2026/12/reino-de-hades-estrena-su-cuarto-album-simbiosis/",
-   "fuente": "Cuartel del Metal",
-   "tema": "Música",
-   "fecha": "2026-12-04T06:41:55-05:00",
-   "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/12/reino-de-hades-estrena-su-cuarto-album-simbiosis-portada.jpg"
-  },
-  {
    "id": "2ed9710362",
    "titulo": "Gran Turismo 7 ya sería el juego más vendido de la saga, según su creador",
    "extracto": "Kazunori Yamauchi, el creador de Gran Turismo, ha comentado que 'cree' que Gran Turismo 7 es ya el juego más vendido de toda la saga, superando así a la tercera entrega. Kazunori Yamauchi, el creador de Gran Turismo 7, ha afirmado que \"cree\" que Gran Turismo 7 ya es la entrega m…",
@@ -702,44 +802,14 @@
    "imagen": "https://i.blogs.es/52c0d8/tgas-2025-divinity-monument/1024_2000.jpeg"
   },
   {
-   "id": "e84d079431",
-   "titulo": "\"¿Podemos estar de acuerdo en que no se debe masacrar a niños?\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
-   "extracto": "Francesca Albanese, relatora especial de la ONU para los territorios palestinos ocupados, llegó a México esta semana después de que Costa Rica no le permitiera la entrada por “motivos de seguridad”. BBC Mundo habló con ella.",
-   "enlace": "https://www.bbc.com/mundo/articles/cm4gn4pqxx45o?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Internacionales",
-   "fecha": "2026-12-04T06:28:33-05:00",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae29/live/b7116b60-ef6a-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "id": "36cff964cd",
-   "titulo": "Fate/EXTRA Record tendrá demo este mismo mes y podrás probar gratis el inicio del juego",
-   "extracto": "Marvelous ha confirmado que el 18 de diciembre podremos descargar una demo gratuita de Fate/EXTRA Record, el remake de un clásico RPG anime. Marvelous ha anunciado que a partir del próximo día 18 de diciembre podremos probar Fate/Extra Record de forma completamente gratuita grac…",
-   "enlace": "https://vandal.elespanol.com/noticia/2026338023/fateextra-record-tendra-demo-este-mismo-mes-y-podras-probar-gratis-el-inicio-del-juego/",
+   "id": "4729fd2e28",
+   "titulo": "Como The Last of Us en una Noruega devastada por una invasión alienígena: Así es Perfect Hosts",
+   "extracto": "Perfect Hosts es una aventura de acción, sigilo y supervivencia de veteranos de The Witcher 3 y Cyberpunk 2077 que llegará en 2027 a PC y consolas. El estudio independiente polaco Bambaa, fundado por veteranos de la industria que han trabajado en títulos como The Witcher 3: Wild…",
+   "enlace": "https://vandal.elespanol.com/noticia/2026338024/como-the-last-of-us-en-una-noruega-devastada-por-una-invasion-alienigena-asi-es-perfect-hosts/",
    "fuente": "Vandal",
    "tema": "Videojuegos",
-   "fecha": "2026-12-04T06:06:00-05:00",
-   "imagen": "https://media.vandal.net/m/12-2026/4/20261241264213_1.jpg"
-  },
-  {
-   "id": "748a173048",
-   "titulo": "Cada vez más jugadores están perdiendo la diversión de los videojuegos y su solución es la regla del tres",
-   "extracto": "Disfrutar de los videojuegos a veces puede ser todo un reto en sí mismo. Cada día salen más y más juegos y no resulta fácil mantener la perspectiva. Entre las rebajas de Steam, los bundles, las suscripciones o los juegos gratis, la biblioteca de algunos fans crece hasta volverse…",
-   "enlace": "https://www.vidaextra.com/industria/cada-vez-jugadores-estan-perdiendo-diversion-videojuegos-su-solucion-regla-tres",
-   "fuente": "Vida Extra",
-   "tema": "Videojuegos",
-   "fecha": "2026-12-04T06:00:22-05:00",
-   "imagen": "https://i.blogs.es/6d5082/uncharted-4-nathan-elena-playstation/1024_2000.jpeg"
-  },
-  {
-   "id": "32758f24c0",
-   "titulo": "ChatGPT se conecta con CapCut para editar vídeos a golpe de instrucciones de texto",
-   "extracto": "ByteDance lanza un plugin que conecta ChatGPT con CapCut para editar vídeos con texto: guiones, montaje y subtítulos, desde la app de escritorio. La noticia ChatGPT se conecta con CapCut para editar vídeos a golpe de instrucciones de texto fue publicada originalmente en Wwwhatsn…",
-   "enlace": "https://wwwhatsnew.com/2026/12/04/chatgpt-capcut-plugin-editar-videos-instrucciones-texto/",
-   "fuente": "WWWhat's new — IA",
-   "tema": "IA",
-   "fecha": "2026-12-04T06:00:00-05:00",
-   "imagen": "https://wwwhatsnew.com/wp-content/uploads/2026/12/chatgpt-capcut-edicion-video-instrucciones-1200x675.webp"
+   "fecha": "2026-12-04T06:19:00-05:00",
+   "imagen": "https://media.vandal.net/m/12-2026/4/perfect-hosts-20261248291045_9.jpg"
   },
   {
    "id": "2430122390",
@@ -750,6 +820,16 @@
    "tema": "Tecnología",
    "fecha": "2026-12-04T06:00:00-05:00",
    "imagen": "https://i.blogs.es/8df6ab/1201_fa2/1024_2000.jpeg"
+  },
+  {
+   "id": "7ebc0d201a",
+   "titulo": "El primer censo del litoral canario identifica 13.656 construcciones - El Burgado Digital",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdVUyempyLVRxNVhIN0ZaMDhlQVA2N0RjYU9tYjJRRHdocW9RSUtndWNWQXZ6Wk5VSTN0VmxtNHYyZFFhdXhFeFhOM2RmNEc1bmVEVE9ZdnhxRG5ZZW90NmYzS3lMVVRIMFktZnB5R1NwNkFoSW5qNS13cTdtRTdyM09STHZuLVdEdFA0VnRFZDcwaWV4Umc?oc=5",
+   "fuente": "Google Noticias — Población y demografía",
+   "tema": "Internacionales",
+   "fecha": "2026-12-04T05:55:25-05:00",
+   "imagen": null
   },
   {
    "id": "20a7f65567",
@@ -832,54 +912,24 @@
    "imagen": null
   },
   {
-   "id": "76688d929b",
-   "titulo": "El iPhone 20 Pro apostará por el titanio… y otros fabricantes seguirán su camino",
-   "extracto": "Compañías como Samsung o Xiaomi también apuntan al uso de este material como parte de sus modelos más completos y caros en el mercado.",
-   "enlace": "https://cincodias.elpais.com/smartlife/smartphones/2026-12-04/iphone-20-pro-titanio-otros-fabricantes.html",
-   "fuente": "Cinco Días",
-   "tema": "Tecnología",
-   "fecha": "2026-12-04T05:00:00-05:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5W5ZBXI5KRJXBJSZVH2DZJXAQ4.jpg?auth=f9a463563982d54efd053d3c9b264531a02372f3b607171b7de77df18b3e364d"
-  },
-  {
-   "id": "db024f0bde",
-   "titulo": "Más de US$ 430.000 millones en bitcoin podrían quedar expuestos ante el avance de la computación cuántica - Forbes Argentina",
+   "id": "691a83696c",
+   "titulo": "Canarias ya tiene el censo del litoral y estudiará qué construcciones podrían ser demolidas - Libertad Digital",
    "extracto": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdXphd2lWOXZlQnM4T3cwT3EyaUFXdGh4enFVUThGUVhqcjFTU0x5VlBNcy1jcVVUNldBSVF6MnRHY05hZ0djcW9wTk1oSFN1dmJLbjN1NU5McGRha1lpbE1HMXpEbzVLNUF3NXlSWUtodEowem44WWR5LThZSDM5aDh6a1lUZmpNZXIxdXVWUk1Sa254ZUtjSHhzRldUSHUzQnl4STNtOXVBYzdCLWdXZmJ5U1BvWVN0MVVleUN6cV9NV3pWM2VHY9IBzgFBVV95cUxQWF92RS1hZGxwZ2RRclktQk5WbWIxeUUxWVBCaW9maV9NaE1IQjdHV0JWazJhbnViUkVFQVNSTENEWU5EY2llRHB0aDZsemlySy1xbzRVWUtFMVVwaUtxODJ4eVVYS3FkOG84NUxvS3VHNWx0RWV2LXI5NTNhZWI3U2x3amRuR0ZUU1BIUDBEU3pWclQ1VlVGMmlzWGgwS3ZnTWw1SUYxVlhkVXhRU0h2a3hOUnRQNlVvRUZVZVBDbE5jSEQ2TFYxSFREaHBMUQ?oc=5",
-   "fuente": "Google Noticias — Física cuántica",
-   "tema": "Ciencia",
-   "fecha": "2026-12-04T04:48:00-05:00",
+   "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbFBNSGVaYkZ0TnNVRXA1UWpOZXdRTmRjWS1fVjBRU1k5RzQ2SF85d18wZGxsbE1zb0RSRmJMTzRkNlE0a3hWMEc3MHlJdUFnbFpheTZ3VlVweW5nZDFRSG9Jdk9uM2JqS0hONDR6aGlPanJ0emtsaFZSZVFSdGxjbXV6T3VfUlJOR0dGbS0xWmh1YjNKazJBaXJsUTJYNjM5MUtjMGFYYnNEaXgzQ201ODJBNVBBOWZfMjctVEhJeUF4NGJHNGV3R0RiRDB4aXdPR3JfcXJrMW9xejdHNWQxcDZ3aG1Ea2lzdTJnUEFiNDRNc3RnWi1XMjA2Y1Q2Mk5kZXk3ajdtRTdPel9p0gGXAkFVX3lxTE54ZW1PTzJXV0QyWHFIQnVfOENJRU1heHRBWHJ3VHZuemtxMW9tWk1BMWQyQUhQTDBCZU5jaGhvTjd4dloxajllZlg3bnFSYVEwMXQ4eGU2UEVTUlNOVldNTzctZjl1UE5FYVh4RXJMVlEzNWVhYkNSVUdLeEdFRXNIek11VWY4dWxud2RsaVdBbE5oQ3d5Zkc3R2taZXZVZnZfbUpMam5FY1J1eUpWcnBvY2lPOXRpYkNjT1BQNU54c0RZQThDQW9EdjFnU2l2LUV0YzZQQWhKSGlycFA1QTFuRmk4NGtuWXN5cnVlbE9xUFZEMzNncjhDQkg0VU1nX2VCNi10SjRJWEJEc1ZGZE45aXY1S2tGQQ?oc=5",
+   "fuente": "Google Noticias — Población y demografía",
+   "tema": "Internacionales",
+   "fecha": "2026-12-04T04:21:20-05:00",
    "imagen": null
   },
   {
-   "id": "37efe19375",
-   "titulo": "El envejecimiento altera los circuitos neuronales que permiten recuperar los recuerdos",
-   "extracto": "Un estudio en ratones revela que, con la edad, las células cerebrales implicadas en la memoria se reactivan con menor frecuencia y presentan una respuesta molecular menos coordinada. Los resultados aportan nuevas claves para comprender el deterioro cognitivo asociado al paso del…",
-   "enlace": "https://www.agenciasinc.es/Noticias/el-envejecimiento-altera-los-circuitos-neuronales-que-permiten-recuperar-los-recuerdos",
-   "fuente": "Agencia SINC",
-   "tema": "Ciencia",
-   "fecha": "2026-12-04T04:47:23-05:00",
+   "id": "874d8f95ab",
+   "titulo": "Descartan censo de discapacidad por falta de presupuesto en Tulancingo - Periódico Ruta",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTVObkYyLXVGaGpfQUFsa3k5a2NZeUZkTDBXemo0eUcxUHVkWmtwTDFVUDl5YlFBdm1JVnRhR0NiZVhGSGFPSlV2cUNaSHlfYTJhbTdOV1dGSWRadlpQcG9NYk5FZk9VQkZiVWpXcXNSTDB5WmhzaDhQa3lMNy1NRXB4bjBkbXhjTDh0c3hDdnhkdldGcmtpQ0d1Uk94MHBUaG1j?oc=5",
+   "fuente": "Google Noticias — Población y demografía",
+   "tema": "Internacionales",
+   "fecha": "2026-12-04T03:13:09-05:00",
    "imagen": null
-  },
-  {
-   "id": "937710d04f",
-   "titulo": "Reconstruyen la evolución de un serotipo de Salmonella emergente en Europa",
-   "extracto": "El estudio, que analiza un serotipo de la bacteria causante de una de las infecciones alimentarias más comunes, aporta evidencias sobre la posible vinculación de este patógeno con reservorios ambientales y con fauna silvestre, y sobre su capacidad para generar linajes diferentes…",
-   "enlace": "https://www.agenciasinc.es/Noticias/reconstruyen-la-evolucion-de-un-serotipo-de-salmonella-emergente-en-europa",
-   "fuente": "Agencia SINC",
-   "tema": "Ciencia",
-   "fecha": "2026-12-04T04:11:40-05:00",
-   "imagen": null
-  },
-  {
-   "id": "edf96f9c91",
-   "titulo": "OpenAI da marcha atrás y mantiene el acceso de Cursor a sus modelos tras pactar con SpaceX",
-   "extracto": "OpenAI revierte el corte de acceso a sus modelos para Cursor (ahora Grok Build) tras pactar con SpaceX, que compró la herramienta de programación. La noticia OpenAI da marcha atrás y mantiene el acceso de Cursor a sus modelos tras pactar con SpaceX fue publicada originalmente en…",
-   "enlace": "https://wwwhatsnew.com/2026/12/04/openai-mantiene-acceso-cursor-grok-build-acuerdo-spacex/",
-   "fuente": "WWWhat's new — IA",
-   "tema": "IA",
-   "fecha": "2026-12-04T04:00:00-05:00",
-   "imagen": "https://wwwhatsnew.com/wp-content/uploads/2026/12/openai-cursor-acuerdo-acceso-modelos-1200x675.webp"
   },
   {
    "id": "70ffbe4611",
@@ -942,14 +992,14 @@
    "imagen": "https://wwwhatsnew.com/wp-content/uploads/2026/12/telegram-dictator-agente-ia-resumen-chats-1200x675.webp"
   },
   {
-   "id": "c5814ae5d7",
-   "titulo": "El curioso caso del perro de la IA que no ha ladrado",
-   "extracto": "La OPV de Anthropic revela que ni sus dueños esperan que este tecnología conquiste pronto los mercados",
-   "enlace": "https://cincodias.elpais.com/opinion/2026-12-04/el-curioso-caso-del-perro-de-la-ia-que-no-ha-ladrado.html",
+   "id": "ba65a0ea8c",
+   "titulo": "Política energética y neutralidad",
+   "extracto": "Sin planificación, el mercado prolongaría el dominio de los combustibles fósiles y frenaría el desarrollo renovable",
+   "enlace": "https://cincodias.elpais.com/opinion/2026-12-04/politica-energetica-y-neutralidad.html",
    "fuente": "Cinco Días",
-   "tema": "IA",
+   "tema": "Ciencia",
    "fecha": "2026-12-03T23:40:00-05:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4IP5URPJPBLNPAZJ6VQRIMOLXE.jpg?auth=4624587a97064244967a10a81065a2646f222578aa727905bf71224f7d0e2197"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/E3NGRLIIUSOU7MQJJPKMMTLQXE.jpg?auth=55bcd4aa91f9ebceddb9967a7c138ae7813eb38a7a8472d01c38301c8c552d41"
   },
   {
    "id": "02ff7e8708",
@@ -972,24 +1022,14 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/USP7DW54GRCSPFYI4JHGJPAFYQ.jpg?auth=c35801adb9312bb244e43fcc2ed8f379baae751f129a2c4d9290e8ef4ac4a48c"
   },
   {
-   "id": "4c5c09ec24",
-   "titulo": "ZZ Top en Buenos Aires: “El glamour y el estilo, por sobre todas las cosas”",
-   "extracto": "Hay artistas que mutaron de identidad y sonido a lo largo de su carrera. Que fueron cambiando de formula. Que se movieron a otros estilos. Y que con el correr de los años, se fueron adaptando a las nuevas tendencias de turno. En cambio, hay otros que siempre fueron fieles a sus…",
-   "enlace": "https://tracktohell.com/zz-top-en-buenos-aires-el-glamour-y-el-estilo-por-sobre-todas-las-cosas/",
-   "fuente": "Track to Hell",
-   "tema": "Música",
-   "fecha": "2026-12-03T22:49:50-05:00",
-   "imagen": null
-  },
-  {
-   "id": "7c7ed79ddf",
-   "titulo": "¿Qué es la criptografía poscuántica y por qué urge adoptarla?",
-   "extracto": "La Agencia de Seguridad Nacional de Estados Unidos emitió un comunicado, respaldado por Amazon, Anthropic, Apple, Google, Microsoft, OpenAI y Oracle, que pide migrar a la criptografía poscuántica, algoritmos capaces de resistir a los futuros computadores cuánticos, que podrían r…",
-   "enlace": "https://www.france24.com/es/video/20261204-qu%C3%A9-es-la-criptograf%C3%ADa-poscu%C3%A1ntica-y-por-qu%C3%A9-urge-adoptarla",
-   "fuente": "France 24 Español",
-   "tema": "IA",
-   "fecha": "2026-12-03T22:30:38-05:00",
-   "imagen": "https://s.france24.com/media/display/47ce862a-ef92-11f1-a488-7347ce762d59/w:1024/p:16x9/ES-20261203-203651-203918-CS.jpg"
+   "id": "cadb8cb549",
+   "titulo": "El algoritmo de las hormigas: así se fabrica hoy el éxito de un restaurante de moda",
+   "extracto": "Como en una gran bacanal de la notoriedad por la notoriedad, todos contribuyen a generar el fenómeno del restaurante que es famoso porque es famoso, aunque pueda no ser mejor que otros de las cercanías, o aunque hoy ya no sea lo que un día fue",
+   "enlace": "https://elpais.com/gastronomia/2026-12-04/el-algoritmo-de-las-hormigas-asi-se-fabrica-hoy-el-exito-de-un-restaurante-de-moda.html",
+   "fuente": "Cinco Días",
+   "tema": "Tecnología",
+   "fecha": "2026-12-03T23:25:00-05:00",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/CHUXQCRMSNHO5A5JOV4GFBRMHY.jpg?auth=510c06be19eb8edfa8ac6a2875ae61086aabf5387aebdb13a993f2046a2d8cf0"
   },
   {
    "id": "aef6af86b5",
@@ -997,7 +1037,7 @@
    "extracto": "El director ejecutivo de Nvidia, Jensen Huang, reconoció este 3 de diciembre, ante el Comité de Banca del Senado de Estados Unidos, que los chips de inteligencia artificial de su compañía probablemente ingresaron de contrabando a China. Se trata de su primera declaración pública…",
    "enlace": "https://www.france24.com/es/video/20261204-jensen-huang-de-nvidia-admite-que-chips-de-ia-probablemente-ingresaron-de-contrabando-a-china",
    "fuente": "France 24 Español",
-   "tema": "IA",
+   "tema": "Tecnología",
    "fecha": "2026-12-03T22:27:26-05:00",
    "imagen": "https://s.france24.com/media/display/77aef8fc-ef92-11f1-bbee-bb901a9e300d/w:1024/p:16x9/capture-27e70643.jpg"
   },
@@ -1012,54 +1052,24 @@
    "imagen": "https://s.france24.com/media/display/a3d7b870-ef41-11f1-94d1-bb901a9e300d/w:1024/p:16x9/2026-12-03T152347Z-442663432-RC2F0PAYA47T-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg"
   },
   {
-   "id": "3e73e1c53b",
-   "titulo": "Informe desde Washington: Huang reconoce que algunos chips de Nvidia llegaron a China",
-   "extracto": "Jensen Huang, de Nvidia, admitió este 3 de diciembre que las computadoras que llevaban los chips de la compañía estaban siendo sacadas de contrabando de Estados Unidos. Hizo esta admisión ante el Comité Bancario del Senado, su primer testimonio público desde que fue derrocado y…",
-   "enlace": "https://www.france24.com/es/video/20261204-informe-desde-washington-huang-reconoce-que-algunos-chips-de-nvidia-llegaron-a-china",
-   "fuente": "France 24 Español",
-   "tema": "Tecnología",
-   "fecha": "2026-12-03T21:13:32-05:00",
-   "imagen": "https://s.france24.com/media/display/6021b394-ef80-11f1-bb25-bb901a9e300d/w:1024/p:16x9/ES-20261203-150218-150528-CS.jpg"
+   "id": "8342385180",
+   "titulo": "LLA pospuso el dictamen de la ONU de Trump y el paquete de acuerdos con EE.UU - El Destape",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWYtMW1WN3VXbDhvcE9FczBVdzhjNWZnQkwweGJBcjFHbW81ME5KVnJhek9NZFJlS2ktVWhkVVlwTTZoc0Q3ME80SzZIU0Z4WkRSc0pISXotamZyZFhVMUhYenRNdlAzdGI1VEJMRlAwOGxPNHdBaWhWa2ozb3VXVFhaYk9OZ0dTRGRucUNlQURmRHprZDBRMnpPS2p1bnhDbDBUODBDb0nSAbwBQVVfeXFMTy1tYUxMWHRIOUhBNEIwWlZoZUd4TmtfWm42NXREaUZqLTRQLUxMS1RINWZ4YW5yT3RTcG1KSzFOYzVLYlZCVG9SVGJvalJYN3RwQktlNm91VXhZbnpzaHRfQmdZMVl2Vm5DMUxXeTFOR0l0cURDSThlaU92b2dOUE1KTVUyYXFab19WaWtvM3RhaTBTU01pTE9nbnBBOWI2dHN0cG1yR3ZnajBaX1RmV0NMclVmbjkyUG5DTTM?oc=5",
+   "fuente": "Google Noticias — Organismos internacionales",
+   "tema": "Internacionales",
+   "fecha": "2026-12-03T18:49:20-05:00",
+   "imagen": null
   },
   {
-   "id": "3e298408db",
-   "titulo": "¿Trump defiende a Jensen Huang o al activo estratégico de Nvidia para EE. UU.?",
-   "extracto": "Jensen Huang, director ejecutivo de Nvidia, reconoció este 3 de diciembre ante el Comité de Banca del Senado de Estados Unidos que los chips de inteligencia artificial (IA) de su empresa probablemente fueron introducidos de contrabando en China. Fue su primera declaración públic…",
-   "enlace": "https://www.france24.com/es/video/20261204-trump-defiende-a-jensen-huang-o-al-activo-estrat%C3%A9gico-de-nvidia-para-ee-uu",
-   "fuente": "France 24 Español",
-   "tema": "IA",
-   "fecha": "2026-12-03T21:06:31-05:00",
-   "imagen": "https://s.france24.com/media/display/a33e86e8-ef7b-11f1-8937-39135063a4e7/w:1024/p:16x9/ES-20261203-131659-132835-CS.jpg"
-  },
-  {
-   "id": "59a1cac40c",
-   "titulo": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
-   "extracto": "El director de Nvidia se enfrentó a un intenso interrogatorio por parte de los legisladores estadounidenses sobre el contrabando de chips de IA, su relación extramatrimonial con una supuesta espía china y las preocupaciones en materia de seguridad nacional.",
-   "enlace": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "IA",
-   "fecha": "2026-12-03T19:31:36-05:00",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c7d7/live/c9d87ea0-ef65-11f1-8d3a-df41663ad6e4.jpg"
-  },
-  {
-   "id": "71a6bfcb2f",
-   "titulo": "Sara Degli-Esposti (CSIC): “Debemos plantearnos qué ganamos y qué perdemos cuando automatizamos”",
-   "extracto": "Advierte de que los trabajos más expuestos a la IA son los de abogados, intérpretes, creativos, la industria del cine, el sector del videojuego y programadores de software",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/sara-degli-esposti-csic-debemos-plantearnos-que-ganamos-y-que-perdemos-cuando-automatizamos.html",
-   "fuente": "Cinco Días",
-   "tema": "IA",
-   "fecha": "2026-12-03T15:43:35-05:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5SYYFM6ROZDSXO2QQ367RI6FSI.JPG?auth=960b85f079fc9298760290d0942fc81b1b66a9be56cedd23c7339f7dba150a55"
-  },
-  {
-   "id": "708b4254be",
-   "titulo": "Anthropic se dispara un 66% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
-   "extracto": "El gigante de la IA, que marca nuevos máximos históricos, podría entrar en los próximos días en índices como el Russell 1000, Russell 3000 y Nasdaq 100",
-   "enlace": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
-   "fuente": "Cinco Días",
-   "tema": "IA",
-   "fecha": "2026-12-03T15:41:33-05:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VIWPFA24WFINVKG42TGB6QW74A.jpg?auth=441ebececced7dd47f4406f9110a7d7c63bbd140302f6210d6331f898ea18990"
+   "id": "67a3dd7ef5",
+   "titulo": "Variante de Covid-19 alerta a EU: síntomas y por qué la vigila la OMS - 24-horas",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeW85dEVBdTJsS0oxbzByRG1LYW1vaXF2Q2RCM01tUjBvYm5RX1lmQ2wyUW1ERk9QelJsWDNNd3dKbThlRFJsMGJ2UExmc1libWtUTFFYZWk4aV9DZTFfeHplTGlrMU9jNHhwNDlVSV8tQm1YeExOZkVaV1dETjJyOFVZdzBMTFRIcnV3ek5NN0s5dFEwdjVnaVZSb28yNExFLUE?oc=5",
+   "fuente": "Google Noticias — Organismos internacionales",
+   "tema": "Internacionales",
+   "fecha": "2026-12-03T15:23:56-05:00",
+   "imagen": null
   },
   {
    "id": "9252224a31",
@@ -1072,16 +1082,6 @@
    "imagen": "https://wwwhatsnew.com/wp-content/uploads/2026/12/wwwhatsnew532.jpg"
   },
   {
-   "id": "b99eaafec1",
-   "titulo": "Ribera aboga por las fusiones transeuropeas y estrechar el control sobre los gigantes de la IA",
-   "extracto": "La vicepresidenta de la Comisión Europea defiende en los XIX Premios CincoDías ganar escala en el mercado único, impulsar la descarbonización e intensificar la vigilancia sobre los grandes operadores tecnológicos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/ribera-aboga-por-las-fusiones-transeuropeas-y-estrechar-el-control-sobre-los-gigantes-de-la-ia.html",
-   "fuente": "Cinco Días",
-   "tema": "IA",
-   "fecha": "2026-12-03T14:44:28-05:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P7VEK7NCSVFZBCOWKF7ATIYXQ4.jpg?auth=a9eb101dd0c73f4154ba0665a6087c18f22023014f9929171777d4d5e06b7d50"
-  },
-  {
    "id": "8004b05b64",
    "titulo": "\"Nos hemos quedado sin superlativos para describirlo\": el fenómeno de El Niño de 2026 se convierte en el más fuerte desde que existen registros, según la ONU",
    "extracto": "Según la agencia meteorológica y climática de la ONU, el fenómeno de El Niño de este año es el más intenso desde que se tienen registros.",
@@ -1090,6 +1090,36 @@
    "tema": "Internacionales",
    "fecha": "2026-12-03T12:55:02-05:00",
    "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d73a/live/dfd13380-ef44-11f1-ac9e-c777e43aa98b.jpg"
+  },
+  {
+   "id": "772adb0df7",
+   "titulo": "Cisco y Thales Alenia Space se alían para poner los primeros centros de datos en órbita de Europa",
+   "extracto": "Cisco y Thales Alenia Space se alían para construir la primera infraestructura de computación orbital de Europa, con capacidad inicial prevista para 2030. La noticia Cisco y Thales Alenia Space se alían para poner los primeros centros de datos en órbita de Europa fue publicada o…",
+   "enlace": "https://wwwhatsnew.com/2026/12/03/cisco-thales-centros-datos-orbitales-europa/",
+   "fuente": "WWWhat's new — IA",
+   "tema": "IA",
+   "fecha": "2026-12-03T10:00:00-05:00",
+   "imagen": "https://wwwhatsnew.com/wp-content/uploads/2026/12/centros-datos-orbitales-europa-1200x675.webp"
+  },
+  {
+   "id": "028d4ce8d9",
+   "titulo": "Modelo de lenguaje detecta los problemas de medicación en atención primaria en Reino Unido - https://saluddigital.com/",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHV0TWlxMG1saXRGVllyV1hncl9aQVRlYTdxdlpRZHpIOTFoT1lKX1hoX0JRdFN1MFk4QXo5S2NGeEM1RzNaMHJjckRsTlJ2YjhmcENSRDY5blVMdXRKWTJZU0RqQmJXTXk4RU9fbkJjbGlVVWROengxS01EMHItdkhSRWdJNjAzbzdWVmx0M1p3QXgzVURBTmo0UC1JOTdhM1JGc1FaaGhLOVNoUWY5VUtrXzJUUE9sTU05YUZSeWxOTGc?oc=5",
+   "fuente": "Google Noticias — Modelos y redes neuronales",
+   "tema": "IA",
+   "fecha": "2026-12-03T09:26:07-05:00",
+   "imagen": null
+  },
+  {
+   "id": "2c7005349a",
+   "titulo": "Claude llega al Apple Watch: ya puedes hablar con el asistente desde la muñeca",
+   "extracto": "Anthropic lanza una app de Claude para el Apple Watch: hablas con el asistente por voz desde la muñeca, en todos los planes. Requiere watchOS 26. La noticia Claude llega al Apple Watch: ya puedes hablar con el asistente desde la muñeca fue publicada originalmente en Wwwhatsnew.c…",
+   "enlace": "https://wwwhatsnew.com/2026/12/03/claude-apple-watch-hablar-asistente-ia-muneca/",
+   "fuente": "WWWhat's new — IA",
+   "tema": "IA",
+   "fecha": "2026-12-03T08:00:00-05:00",
+   "imagen": "https://wwwhatsnew.com/wp-content/uploads/2026/12/claude-apple-watch-voz-1200x675.webp"
   },
   {
    "id": "d33f9e2811",
@@ -1122,6 +1152,26 @@
    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/21-08-2026-UNICEF-Viet-Nam-02.jpg/image560x340cropped.jpg"
   },
   {
+   "id": "1d8bf45efa",
+   "titulo": "Gran Modelo de Lenguaje Multimodal Bilingüe Interpretable para Diversas Tareas Biomédicas - alphaXiv",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LS1JJZ0o3QlJjd0g2ZUJrMFJOUGNBd1VCajUxMkxDWlF5OE9tVVhHbmdxNXh6RXM3V2ZXZE9xUURYVUx6RFhySE9lVjNkY09FUUNWYw?oc=5",
+   "fuente": "Google Noticias — Modelos y redes neuronales",
+   "tema": "IA",
+   "fecha": "2026-12-03T01:35:54-05:00",
+   "imagen": null
+  },
+  {
+   "id": "304fe5ee9c",
+   "titulo": "Aprendizaje automático estima perfiles inmunitarios de tumores pulmonares mediante análisis de sangre - Lab Medica en Español",
+   "extracto": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMVBmRm9INUJYaU5SaVdrVXZReUlFeWgtMXpkd3hIcXlfc0w0akpUZW1mSTIwYk1LYWRSRkhHaVlsZjFZOXVOcjJ5RVJEdXROOXFXRUxXbm5FVmVlRUhZTXh3YTdDeVU1MDV0WVplbE1VaGd3am1UbXRCYmdpVllEeDV0NjBVSElIZmhzOTFXZW51M1pJRUhzckhZN2NOemZWWWhlb1ZBUFp6aXhzS1lQN3FfaDlYSURWaHpiYlJWRHNodnZ1SEkxNC1FUU0xYzF1b0hyYUFIemdoOXhNb0tXRzhRR0RqZENlZGJfbnFjZFM2UlpZ0gH-AUFVX3lxTE9hb28xbmwtOHBkMjJETUJlMV9MandLZW80V1hKNlB4TDZUaGoyX191VnRZS3hIVE1jb0p3V0w1Tk1WSGhjUTNWZ3BLWmk0eXZBa3VFbDhWa1pKMVM0c3ozUmljLXpKcElxYlNoN1MzbUxkR0RQcXRwY3dFZkduOWpVODRRSkw5NHVMUGIzak9RQmNQeG1wMjdSQmU2TVhrMWN4NTRlOThPal84T0lIZ0c2cGlxVkQwUUtDb0RCc3p3bVBXTGhIMHJJY2V2UWtETXZCNTAzNExSbEZPQ3FTalljaU9JZWR2Ml80Q05BZnlZdWFfVXdMaVZ2ZGctZVd3?oc=5",
+   "fuente": "Google Noticias — Modelos y redes neuronales",
+   "tema": "IA",
+   "fecha": "2026-12-02T18:00:07-05:00",
+   "imagen": null
+  },
+  {
    "id": "9d30a3f028",
    "titulo": "Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea",
    "extracto": "El evento, que reúne a casi un millar de empresarios, busca \"hacer realidad\" el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de mañana en Montevideo.",
@@ -1130,16 +1180,6 @@
    "tema": "Internacionales",
    "fecha": "2026-12-02T11:43:00-05:00",
    "imagen": null
-  },
-  {
-   "id": "d65e7fabfe",
-   "titulo": "Yemen: la escalada de los combates aboca al país a una catástrofe humanitaria",
-   "extracto": "La reanudación de los enfrentamientos entre los hutíes y las fuerzas gubernamentales ha puesto fin a cuatro años de relativa calma en Yemen. Desde agosto, más de 380.000 personas se han visto obligadas a abandonar sus hogares, mientras más de 18 millones padecen inseguridad alim…",
-   "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542240",
-   "fuente": "ONU Noticias",
-   "tema": "Internacionales",
-   "fecha": "2026-12-02T07:00:00-05:00",
-   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-UNOCHA-Yemen-01.jpg/image560x340cropped.jpg"
   },
   {
    "id": "3bb26bb036",
@@ -1152,16 +1192,6 @@
    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026_Baikal%203.jpg/image560x340cropped.jpg"
   },
   {
-   "id": "18e1a83c63",
-   "titulo": "Una nueva tragedia marítima en África Occidental deja más de 100 muertos",
-   "extracto": "Una patera que partió de Senegal rumbo a Canarias se quedó sin agua y comida a los seis días de zarpar. En noviembre llegaron a las islas más de 15.000 migrantes, seis veces más que en septiembre, y este año ya hay 870 desaparecidos o fallecidos en la ruta.",
-   "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542235",
-   "fuente": "ONU Noticias",
-   "tema": "Internacionales",
-   "fecha": "2026-12-02T07:00:00-05:00",
-   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg"
-  },
-  {
    "id": "0bcb5c7cc8",
    "titulo": "Fotógrafa mexicana Cristina Mittermeier, premio Campeones de la Tierra 2026 de la ONU por su apoyo a la conservación marina",
    "extracto": "La fotógrafa mexicana Cristina Mittermeier gana el premio Campeones de la Tierra 2026, el galardón ambiental más importante de la ONU, otorgado por el Programa de Naciones Unidas para el Medio Ambiente (PNUMA).",
@@ -1170,6 +1200,16 @@
    "tema": "Internacionales",
    "fecha": "2026-12-02T05:40:00-05:00",
    "imagen": null
+  },
+  {
+   "id": "19a7118931",
+   "titulo": "Los criminales sacan partido a la IA y otras tecnologías para alimentar la trata y la explotación de personas",
+   "extracto": "La trata de personas ya no comienza en la calle, sino en una pantalla. Los traficantes reclutan y explotan hoy a través de redes sociales, videojuegos y mensajería cifrada, y la inteligencia artificial multiplica su alcance, según un nuevo informe de la ONU. El rostro más vulner…",
+   "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542224",
+   "fuente": "ONU Noticias",
+   "tema": "Internacionales",
+   "fecha": "2026-11-30T07:00:00-05:00",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-03-2026_UNODC.jpg/image560x340cropped.jpg"
   }
  ]
 }

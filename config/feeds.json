@@ -9,7 +9,7 @@
   {"nombre": "Vandal", "url": "https://vandal.elespanol.com/xml.cgi", "tema": "Videojuegos", "filtro": "ninguno"},
   {"nombre": "Google Noticias — Xbox Game Pass", "url": "https://news.google.com/rss/search?q=Xbox+%22Game+Pass%22&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Videojuegos", "filtro": "ninguno"},
 
-  {"nombre": "Agencia SINC", "url": "https://www.agenciasinc.es/feed/Noticias", "tema": "Ciencia", "filtro": "ninguno"},
+  {"nombre": "Agencia SINC", "url": "https://www.agenciasinc.es/feed/Noticias", "tema": "Ciencia", "filtro": "ninguno", "max": 3},
   {"nombre": "Muy Interesante", "url": "https://muyinteresante.okdiario.com/feed/", "tema": "Ciencia", "filtro": "incluir"},
   {"nombre": "Google Noticias — Astronomía", "url": "https://news.google.com/rss/search?q=astronom%C3%ADa+descubrimiento&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Ciencia", "filtro": "ninguno"},
   {"nombre": "Google Noticias — Arqueología", "url": "https://news.google.com/rss/search?q=arqueolog%C3%ADa+hallazgo&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Ciencia", "filtro": "ninguno"},
@@ -24,6 +24,7 @@
   {"nombre": "Google Noticias — Robótica", "url": "https://news.google.com/rss/search?q=rob%C3%B3tica+robots&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Tecnología", "filtro": "ninguno"},
   {"nombre": "WWWhat's new — IA", "url": "https://wwwhatsnew.com/category/inteligencia-artificial/feed/", "tema": "IA", "filtro": "ninguno"},
   {"nombre": "Google Noticias — Modelos y redes neuronales", "url": "https://news.google.com/rss/search?q=%22redes+neuronales%22+OR+%22modelo+de+lenguaje%22+OR+%22aprendizaje+autom%C3%A1tico%22+OR+%22aprendizaje+profundo%22&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "IA", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Laboratorios de IA", "url": "https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+DeepMind+OR+%22Google+Gemini%22+OR+ChatGPT&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "IA", "filtro": "ninguno"},
   {"nombre": "Google Noticias — Agentes y automatización", "url": "https://news.google.com/rss/search?q=%22agentes+de+IA%22+OR+%22automatizaci%C3%B3n+con+IA%22+OR+%22IA+generativa%22&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "IA", "filtro": "ninguno"},
 
   {"nombre": "Motorsport.com F1", "url": "https://es.motorsport.com/rss/f1/news/", "tema": "Deportes", "filtro": "ninguno"},
@@ -42,9 +43,11 @@
   {"nombre": "Google Noticias — Bolsa y Wall Street", "url": "https://news.google.com/rss/search?q=bolsa+%22Wall+Street%22+%C3%ADndices&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Economía", "filtro": "ninguno"},
   {"nombre": "Google Noticias — Petróleo y oro", "url": "https://news.google.com/rss/search?q=petr%C3%B3leo+oro+materias+primas&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Economía", "filtro": "ninguno"},
 
-  {"nombre": "ONU Noticias", "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml", "tema": "Internacionales", "filtro": "ninguno"},
+  {"nombre": "ONU Noticias", "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml", "tema": "Internacionales", "filtro": "incluir"},
   {"nombre": "DW Español", "url": "https://rss.dw.com/rdf/rss-sp-all", "tema": "Internacionales", "filtro": "incluir"},
   {"nombre": "France 24 Español", "url": "https://www.france24.com/es/rss", "tema": "Internacionales", "filtro": "incluir"},
   {"nombre": "BBC Mundo", "url": "https://feeds.bbci.co.uk/mundo/rss.xml", "tema": "Internacionales", "filtro": "incluir"},
-  {"nombre": "Google Noticias — Desastres naturales", "url": "https://news.google.com/rss/search?q=terremoto+hurac%C3%A1n+erupci%C3%B3n+tsunami&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Internacionales", "filtro": "ninguno"}
+  {"nombre": "Google Noticias — Desastres naturales", "url": "https://news.google.com/rss/search?q=terremoto+hurac%C3%A1n+erupci%C3%B3n+tsunami&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Internacionales", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Organismos internacionales", "url": "https://news.google.com/rss/search?q=ONU+OR+OMS+OR+UNESCO+OR+%22Banco+Mundial%22+acuerdo&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Internacionales", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Población y demografía", "url": "https://news.google.com/rss/search?q=demograf%C3%ADa+OR+natalidad+OR+%22poblaci%C3%B3n+mundial%22+OR+censo&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Internacionales", "filtro": "ninguno"}
 ]

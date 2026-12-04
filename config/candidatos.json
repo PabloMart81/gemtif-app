@@ -48,6 +48,9 @@
     {"tema": "IA", "nombre": "WWWhat's new — IA", "url": "https://wwwhatsnew.com/category/inteligencia-artificial/feed/", "estado": "sin verificar"},
     {"tema": "IA", "nombre": "Google Noticias — Modelos y redes neuronales", "url": "https://news.google.com/rss/search?q=%22redes+neuronales%22+OR+%22modelo+de+lenguaje%22+OR+%22aprendizaje+autom%C3%A1tico%22+OR+%22aprendizaje+profundo%22&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
     {"tema": "IA", "nombre": "Google Noticias — Laboratorios de IA", "url": "https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+DeepMind+OR+%22Google+Gemini%22+OR+ChatGPT&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
-    {"tema": "IA", "nombre": "Google Noticias — Agentes y automatización", "url": "https://news.google.com/rss/search?q=%22agentes+de+IA%22+OR+%22automatizaci%C3%B3n+con+IA%22+OR+%22IA+generativa%22&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"}
+    {"tema": "IA", "nombre": "Google Noticias — Agentes y automatización", "url": "https://news.google.com/rss/search?q=%22agentes+de+IA%22+OR+%22automatizaci%C3%B3n+con+IA%22+OR+%22IA+generativa%22&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
+
+    {"tema": "Internacionales", "nombre": "Google Noticias — Organismos internacionales", "url": "https://news.google.com/rss/search?q=ONU+OR+OMS+OR+UNESCO+OR+%22Banco+Mundial%22+acuerdo&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
+    {"tema": "Internacionales", "nombre": "Google Noticias — Población y demografía", "url": "https://news.google.com/rss/search?q=demograf%C3%ADa+OR+natalidad+OR+%22poblaci%C3%B3n+mundial%22+OR+censo&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"}
   ]
 }

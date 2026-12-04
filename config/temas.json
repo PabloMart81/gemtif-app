@@ -1,6 +1,6 @@
 {
-  "_nota": "Orden = orden de las secciones en la página. 'incluir' son raíces (coinciden por prefijo); 'incluir_exactas' son palabras completas. Solo se usan con feeds de filtro 'incluir'. Sin tildes y en minúsculas. Un tema de 'prioritarios' gana a cualquier otro cuando coincide.",
-  "prioritarios": ["IA"],
+  "_nota": "Orden = orden de las secciones en la página. 'incluir' son raíces (coinciden por prefijo); 'incluir_exactas' son palabras completas. Solo se usan con feeds de filtro 'incluir'. Sin tildes y en minúsculas. Un tema de 'prioritarios' gana cuando coincide, pero solo en fuentes 'incluir' de los temas listados; en las demás fuentes 'incluir' ese tema no se considera.",
+  "prioritarios": {"IA": ["Tecnología"]},
   "orden": ["Música", "Videojuegos", "Ciencia", "IA", "Tecnología", "Deportes", "Economía", "Internacionales"],
   "temas": {
     "Música": {
@@ -24,11 +24,11 @@
       "incluir_exactas": ["app", "apps", "gpu", "cpu"]
     },
     "Deportes": {
-      "incluir": ["futbol", "champions", "premier league", "laliga", "bundesliga", "serie a italiana", "beisbol", "baloncesto", "hockey", "tenis", "wimbledon", "roland garros", "formula 1", "gran premio", "verstappen", "hamilton", "alcaraz", "sinner", "djokovic", "real madrid", "barcelona", "atletico de madrid", "manchester", "liverpool", "arsenal"],
-      "incluir_exactas": ["nfl", "nba", "nhl", "mlb", "atp", "wta", "f1", "barca", "chelsea", "bayern"]
+      "incluir": ["futbol", "champions", "premier league", "laliga", "bundesliga", "serie a italiana", "beisbol", "baloncesto", "hockey", "tenis", "wimbledon", "roland garros", "formula 1", "gran premio", "verstappen", "hamilton", "alcaraz", "sinner", "djokovic", "real madrid", "barcelona", "atletico de madrid", "manchester", "liverpool", "arsenal", "copa del mundo", "copa mundial", "mundial 2026", "mundial de clubes", "eliminatoria", "fichaje", "entrenador", "lebron", "playoff"],
+      "incluir_exactas": ["nfl", "nba", "nhl", "mlb", "atp", "wta", "f1", "barca", "chelsea", "bayern", "gol", "goles", "durant", "curry"]
     },
     "Economía": {
-      "incluir": ["bursatil", "cotiz", "nasdaq", "dow jones", "s&p", "wall street", "dolar", "divisa", "tipo de cambio", "bitcoin", "ethereum", "cripto", "blockchain", "petroleo", "brent", "commodit", "materias primas", "inflacion", "producto interno bruto", "producto interior bruto", "tasa de interes", "banco central", "reserva federal", "resultados trimestrales", "beneficios", "adquisici", "ipo", "mercados", "inversor", "empresa", "indice"],
+      "incluir": ["bursatil", "cotiz", "nasdaq", "dow jones", "s&p", "wall street", "dolar", "divisa", "tipo de cambio", "bitcoin", "ethereum", "cripto", "blockchain", "petroleo", "brent", "commodit", "materias primas", "inflacion", "producto interno bruto", "producto interior bruto", "tasa de interes", "banco central", "reserva federal", "resultados trimestrales", "beneficios", "adquisici", "ipo", "mercados", "inversor", "empresa", "indice", "compania", "facturaci", "ingresos", "accionista", "dividendo", "fusion", "salida a bolsa", "capitalizaci", "startup"],
       "incluir_exactas": ["bolsa", "ibex", "oro", "euro", "pib", "fed", "bce", "acciones"]
     },
     "Internacionales": {
