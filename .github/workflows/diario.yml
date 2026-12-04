@@ -2,7 +2,8 @@ name: Publicación diaria
 
 on:
   schedule:
-    - cron: "0 11 * * *"   # 6:00 a. m. en Bogotá (UTC−5)
+    - cron: "23 9 * * *"    # principal: 4:23 a. m. en Bogotá (UTC−5)
+    - cron: "47 10 * * *"   # respaldo: 5:47 a. m.; solo publica si el principal no lo hizo
   workflow_dispatch:
   push:
     branches: [main]
@@ -16,15 +17,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Comprobar si ya se publicó hoy (solo en el respaldo)
+        id: comprobar
+        if: github.event.schedule == '47 10 * * *'
+        run: |
+          HOY=$(TZ=America/Bogota date +%F)
+          PUB=$(curl -fsS "https://gemtif-app.web.app/data/articulos.json?t=$(date +%s)" \
+                | python3 -c "import json,sys; print(json.load(sys.stdin)['generado'][:10])" || true)
+          echo "Publicado: ${PUB:-desconocido} | Hoy (Bogotá): $HOY"
+          if [ "$PUB" = "$HOY" ]; then
+            echo "Ya se publicó hoy; el respaldo no consulta las fuentes."
+            echo "saltar=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.comprobar.outputs.saltar != 'true'
         with:
           python-version: "3.12"
 
       - run: pip install -r requirements.txt
+        if: steps.comprobar.outputs.saltar != 'true'
 
       - run: python src/build.py
+        if: steps.comprobar.outputs.saltar != 'true'
 
       - uses: FirebaseExtended/action-hosting-deploy@v0
+        if: steps.comprobar.outputs.saltar != 'true'
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_GEMTIF_APP }}
@@ -32,6 +50,7 @@ jobs:
           projectId: gemtif-app
 
       - name: Keepalive (evita que GitHub desactive el cron)
+        if: steps.comprobar.outputs.saltar != 'true'
         run: |
           date -u +%F > .keepalive
           if [ -n "$(git status --porcelain .keepalive)" ]; then
