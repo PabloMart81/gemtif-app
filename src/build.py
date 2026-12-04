@@ -1,5 +1,6 @@
-"""Lee los feeds de config/feeds.json, aplica exclusiones y genera docs/index.html."""
+"""Lee los feeds de config/feeds.json, aplica exclusiones y genera docs/data/articulos.json."""
 
+import hashlib
 import html
 import json
 import re
@@ -17,7 +18,6 @@ MAX_POR_TEMA = 15
 MAX_POR_FUENTE = 6  # por fuente dentro de cada tema
 MAX_AUDITORIA = 40
 MAX_RESUMEN = 280
-MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
 socket.setdefaulttimeout(30)  # evita que un feed colgado bloquee el build
 
@@ -40,8 +40,27 @@ def texto_plano(fragmento):
     return texto
 
 
-def fecha_corta(fecha):
-    return f"{fecha.day} {MESES[fecha.month - 1]} {fecha.year}, {fecha:%H:%M}"
+def es_https(url):
+    return isinstance(url, str) and url.startswith("https://")
+
+
+def imagen_de(entrada):
+    """Primera URL https de imagen: media_thumbnail, media_content, enclosure, <img> del resumen."""
+    for m in entrada.get("media_thumbnail") or []:
+        if es_https(m.get("url")):
+            return m["url"]
+    for m in entrada.get("media_content") or []:
+        es_imagen = m.get("medium") == "image" or (m.get("type") or "").startswith("image/")
+        if es_imagen and es_https(m.get("url")):
+            return m["url"]
+    for e in entrada.get("enclosures") or []:
+        if (e.get("type") or "").startswith("image/") and es_https(e.get("href")):
+            return e["href"]
+    for src in re.findall(r"<img[^>]+src=[\"']([^\"']+)", entrada.get("summary") or "", re.I):
+        src = html.unescape(src)
+        if es_https(src):
+            return src
+    return None
 
 
 def patrones_de(raices, exactas):
@@ -129,6 +148,7 @@ def leer_feed(feed, reglas, stats, auditoria):
             "feed": nombre,
             "tema": valor,
             "google": "news.google.com" in feed["url"],
+            "imagen": imagen_de(entrada),
         })
     return items
 
@@ -159,46 +179,17 @@ def seleccionar(items):
     return elegidos
 
 
-def render(temas, generado):
-    e = html.escape
-    bloques = []
-    for tema, items in temas.items():
-        lis = "\n".join(
-            f'<li><a href="{e(i["link"])}" target="_blank" rel="noopener">{e(i["titulo"])}</a>'
-            f'<div class="meta">{e(i["feed"])} · {fecha_corta(i["fecha"])}</div>'
-            f'<p>{e(i["resumen"])}</p></li>'
-            for i in items
-        )
-        bloques.append(f"<section><h2>{e(tema)}</h2>\n<ul>\n{lis}\n</ul></section>")
-    return f"""<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Noticias</title>
-<style>
-body {{ margin: 0; background: #fafafa; color: #111; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }}
-main {{ max-width: 720px; margin: 0 auto; padding: 16px; }}
-h1 {{ margin: 0 0 4px; font-size: 1.6rem; }}
-.generado {{ margin: 0 0 24px; color: #444; font-size: .9rem; }}
-h2 {{ margin: 32px 0 8px; padding-bottom: 4px; border-bottom: 2px solid #111; font-size: 1.25rem; }}
-ul {{ list-style: none; margin: 0; padding: 0; }}
-li {{ padding: 12px 0; border-bottom: 1px solid #ddd; }}
-li a {{ color: #0b3d91; font-weight: 600; text-decoration: none; }}
-li a:hover {{ text-decoration: underline; }}
-.meta {{ color: #444; font-size: .85rem; margin-top: 2px; }}
-li p {{ margin: 6px 0 0; }}
-</style>
-</head>
-<body>
-<main>
-<h1>Noticias</h1>
-<p class="generado">Generado: {fecha_corta(generado)} (hora de Bogotá)</p>
-{chr(10).join(bloques)}
-</main>
-</body>
-</html>
-"""
+def articulo(item):
+    return {
+        "id": hashlib.sha1(item["link"].encode("utf-8")).hexdigest()[:10],
+        "titulo": item["titulo"],
+        "extracto": item["resumen"],
+        "enlace": item["link"],
+        "fuente": item["feed"],
+        "tema": item["tema"],
+        "fecha": item["fecha"].isoformat(),
+        "imagen": item["imagen"],
+    }
 
 
 def main():
@@ -223,9 +214,15 @@ def main():
         for i in elegidos:
             publicadas[i["feed"]] += 1
 
-    salida = RAIZ / "docs/index.html"
-    salida.parent.mkdir(exist_ok=True)
-    salida.write_text(render(temas, datetime.now(ZONA)), encoding="utf-8")
+    todas = sorted((i for items in temas.values() for i in items), key=lambda i: i["fecha"], reverse=True)
+    datos = {
+        "generado": datetime.now(ZONA).replace(microsecond=0).isoformat(),
+        "temas": reglas["orden"],
+        "articulos": [articulo(i) for i in todas],
+    }
+    salida = RAIZ / "docs/data/articulos.json"
+    salida.parent.mkdir(parents=True, exist_ok=True)
+    salida.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
 
     print()
     print("nombre | tema | leídas | sin fecha | excluidas | descartadas | publicadas")
