@@ -10,16 +10,24 @@
     "religi", "iglesia", "papa francisco", "papa leon",
     "farandula", "chisme", "hollywood", "telenovela", "novela", "reality", "celebridad", "alfombra roja",
     "noticiero", "gran hermano", "masterchef", "carnaval", "desfile",
-    "elecciones presidenciales", "elecciones generales", "elecciones legislativas", "elecciones municipales", "campana electoral", "candidato presidencial",
-    "conflicto armado", "alto el fuego", "ofensiva militar", "ataque aereo", "ataques aereos", "tropas", "rehenes", "crisis humanitaria", "refugiad", "israel", "palestin", "netanyahu", "putin", "kremlin", "zelenski",
-    "romance", "infidelidad", "boda", "ex pareja", "divorcio"
+    "elecciones presidenciales", "elecciones generales", "elecciones legislativas", "elecciones municipales", "candidato presidencial",
+    "conflicto armado", "alto el fuego", "ofensiva militar", "ataque aereo", "ataques aereos", "tropas", "rehenes", "crisis humanitaria", "refugiad", "palestin", "netanyahu", "kremlin", "zelenski",
+    "romance", "infidelidad", "ex pareja", "divorcio",
+    "ejercito israeli", "ataque israeli", "gobierno israeli", "su boda",
+    "secuestr", "guerrilla", "disidencia", "paramilitar", "clan del golfo", "narcotrafic", "extorsi", "atentado", "grupo armado", "grupos armados", "lider social", "lideres sociales", "desplazamiento forzado", "falsos positivos", "minas antipersonal",
+    "violacion sexual", "abuso sexual", "violacion de derechos", "violaciones de derechos",
+    "petrismo", "uribismo", "pacto historico", "centro democratico", "xenofob", "racis", "lgbt", "lgtb", "homosexual", "transgener", "homofob", "transfob", "marcha del orgullo"
   ],
-  "palabras_exactas": ["robo", "robos", "vox"],
+  "palabras_exactas": ["robo", "robos", "vox", "farc", "eln", "petro", "uribe"],
   "excluir_url": ["/seleccion/"],
   "_nota_excepciones": "excepciones_por_tema: la palabra no excluye cuando el tema de la fuente está en la lista.",
   "excepciones_por_tema": {
     "guerra": ["Videojuegos", "Economía", "Tecnología", "IA"],
     "invasion": ["Videojuegos"],
     "misil": ["Videojuegos"]
+  },
+  "_nota_solo_en_tema": "solo_en_tema: estas palabras solo excluyen en fuentes de los temas indicados.",
+  "solo_en_tema": {
+    "Colombia": ["muert", "herid", "capturad", "policia", "fiscalia", "carcel", "cadaver", "disparo", "arma de fuego", "violencia", "crimen", "delincuen", "condena", "imputa", "cartel", "tragedia", "accidente de transito"]
   }
 }

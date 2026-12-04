@@ -1,7 +1,7 @@
 {
   "_nota": "Orden = orden de las secciones en la página. 'incluir' son raíces (coinciden por prefijo); 'incluir_exactas' son palabras completas. Solo se usan con feeds de filtro 'incluir'. Sin tildes y en minúsculas. Un tema de 'prioritarios' gana cuando coincide, pero solo en fuentes 'incluir' de los temas listados; en las demás fuentes 'incluir' ese tema no se considera.",
   "prioritarios": {"IA": ["Tecnología"]},
-  "orden": ["Música", "Videojuegos", "Ciencia", "IA", "Tecnología", "Deportes", "Economía", "Internacionales"],
+  "orden": ["Música", "Videojuegos", "Ciencia", "IA", "Tecnología", "Deportes", "Economía", "Internacionales", "Colombia"],
   "temas": {
     "Música": {
       "incluir": [],
@@ -34,6 +34,10 @@
     "Internacionales": {
       "incluir": ["naciones unidas", "asamblea general", "cumbre", "unesco", "unicef", "organizacion mundial de la salud", "poblacion", "demograf", "natalidad", "terremoto", "sismo", "huracan", "tifon", "ciclon", "tsunami", "erupcion", "volcan", "inundacion", "tormenta", "sequia", "desastre natural", "tratado", "union europea", "parlamento europeo"],
       "incluir_exactas": ["onu", "g7", "g20", "oms"]
+    },
+    "Colombia": {
+      "incluir": ["colombia", "bogota", "medellin", "barranquilla", "cartagena", "bucaramanga"],
+      "incluir_exactas": ["cali"]
     }
   }
 }

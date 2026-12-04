@@ -5,6 +5,7 @@ const ICONS = {
   g: 'M7 6h10a4 4 0 014 4v4a3 3 0 01-5.2 2L14 14h-4l-1.8 2A3 3 0 013 14v-4a4 4 0 014-4zM7.5 10v3M6 11.5h3M16 10.5h.01M18 12.5h.01',
   d: 'M12 3a9 9 0 100 18 9 9 0 000-18zM5.6 5.6c3 2.5 3 10.3 0 12.8M18.4 5.6c-3 2.5-3 10.3 0 12.8M3 12h18',
   m: 'M9 18V5l11-2v13M9 18a3 3 0 11-6 0 3 3 0 016 0zM20 16a3 3 0 11-6 0 3 3 0 016 0z',
+  p: 'M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11zM12 7.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5z',
   a: 'M12 3a2 2 0 100 4 2 2 0 000-4zM5 15a2 2 0 100 4 2 2 0 000-4zM19 15a2 2 0 100 4 2 2 0 000-4zM12 7v4M12 11l-5.3 4.3M12 11l5.3 4.3M7 17h10',
   t: 'M8 7h8a1 1 0 011 1v8a1 1 0 01-1 1H8a1 1 0 01-1-1V8a1 1 0 011-1zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4',
   i: 'M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',
@@ -21,7 +22,8 @@ const TEMAS = {
   'Tecnología': { ic: 't', g: 'v', desc: 'Ciberseguridad, robótica, chips y apps' },
   'Deportes': { ic: 'd', g: 'r', desc: 'Fútbol, NFL, NBA, tenis y F1' },
   'Economía': { ic: 'f', g: 'v', desc: 'Divisas, bolsa y cripto' },
-  'Internacionales': { ic: 'i', g: 'n', desc: 'ONU, desastres naturales y demografía' }
+  'Internacionales': { ic: 'i', g: 'n', desc: 'ONU, desastres naturales y demografía' },
+  'Colombia': { ic: 'p', g: 'n', desc: 'Economía, ciencia, cultura e infraestructura' }
 };
 
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];

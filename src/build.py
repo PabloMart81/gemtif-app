@@ -87,6 +87,8 @@ def cargar_reglas():
         "excluir": patrones_de(exclusiones.get("palabras", []), exclusiones.get("palabras_exactas", [])),
         "excluir_url": exclusiones.get("excluir_url", []),
         "excepciones": exclusiones.get("excepciones_por_tema", {}),
+        "solo_en_tema": {tema: patrones_de(palabras, [])
+                         for tema, palabras in exclusiones.get("solo_en_tema", {}).items()},
         "orden": temas["orden"],
         "prioritarios": temas.get("prioritarios", {}),
         "temas": {
@@ -110,12 +112,17 @@ def clasificar(titulo, resumen, link, feed, reglas):
                     if feed["tema"] not in reglas["excepciones"].get(p, []) and patron.search(normal)), None)
     if palabra:
         return "EXCLUIDA", palabra
+    palabra = palabra_excluida(texto, reglas["solo_en_tema"].get(feed["tema"], []))
+    if palabra:
+        return "EXCLUIDA", palabra
     if feed["filtro"] == "ninguno":
         return "TEMA", feed["tema"]
     coinciden = [t for t in reglas["orden"] if palabra_excluida(texto, reglas["temas"].get(t, []))]
     # un tema prioritario solo cuenta en fuentes de los temas de su lista
     coinciden = [t for t in coinciden
                  if t not in reglas["prioritarios"] or feed["tema"] in reglas["prioritarios"][t]]
+    if feed.get("solo_tema"):  # solo el tema de la fuente o un prioritario permitido
+        coinciden = [t for t in coinciden if t == feed["tema"] or t in reglas["prioritarios"]]
     if not coinciden:
         return "DESCARTADA", "sin tema"
     prioritario = next((t for t in reglas["prioritarios"] if t in coinciden), None)

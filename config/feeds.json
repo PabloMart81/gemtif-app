@@ -16,10 +16,10 @@
   {"nombre": "Google Noticias — Física cuántica", "url": "https://news.google.com/rss/search?q=f%C3%ADsica+cu%C3%A1ntica&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Ciencia", "filtro": "ninguno"},
   {"nombre": "Google Noticias — Medicina e investigación", "url": "https://news.google.com/rss/search?q=investigaci%C3%B3n+m%C3%A9dica+avance&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Ciencia", "filtro": "ninguno"},
 
-  {"nombre": "Xataka", "url": "https://www.xataka.com/feedburner.xml", "tema": "Tecnología", "filtro": "incluir"},
-  {"nombre": "Hipertextual", "url": "https://www.hipertextual.com/feed", "tema": "Tecnología", "filtro": "incluir"},
-  {"nombre": "Genbeta", "url": "https://www.genbeta.com/feedburner.xml", "tema": "Tecnología", "filtro": "incluir"},
-  {"nombre": "MIT Technology Review en español", "url": "https://www.technologyreview.es/rss", "tema": "Tecnología", "filtro": "incluir"},
+  {"nombre": "Xataka", "url": "https://www.xataka.com/feedburner.xml", "tema": "Tecnología", "filtro": "incluir", "solo_tema": true},
+  {"nombre": "Hipertextual", "url": "https://www.hipertextual.com/feed", "tema": "Tecnología", "filtro": "incluir", "solo_tema": true},
+  {"nombre": "Genbeta", "url": "https://www.genbeta.com/feedburner.xml", "tema": "Tecnología", "filtro": "incluir", "solo_tema": true},
+  {"nombre": "MIT Technology Review en español", "url": "https://www.technologyreview.es/rss", "tema": "Tecnología", "filtro": "incluir", "solo_tema": true},
   {"nombre": "Google Noticias — Ciberseguridad", "url": "https://news.google.com/rss/search?q=ciberseguridad+hackers&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Tecnología", "filtro": "ninguno"},
   {"nombre": "Google Noticias — Robótica", "url": "https://news.google.com/rss/search?q=rob%C3%B3tica+robots&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Tecnología", "filtro": "ninguno"},
   {"nombre": "WWWhat's new — IA", "url": "https://wwwhatsnew.com/category/inteligencia-artificial/feed/", "tema": "IA", "filtro": "ninguno"},
@@ -49,5 +49,12 @@
   {"nombre": "BBC Mundo", "url": "https://feeds.bbci.co.uk/mundo/rss.xml", "tema": "Internacionales", "filtro": "incluir"},
   {"nombre": "Google Noticias — Desastres naturales", "url": "https://news.google.com/rss/search?q=terremoto+hurac%C3%A1n+erupci%C3%B3n+tsunami&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Internacionales", "filtro": "ninguno"},
   {"nombre": "Google Noticias — Organismos internacionales", "url": "https://news.google.com/rss/search?q=ONU+OR+OMS+OR+UNESCO+OR+%22Banco+Mundial%22+acuerdo&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Internacionales", "filtro": "ninguno"},
-  {"nombre": "Google Noticias — Población y demografía", "url": "https://news.google.com/rss/search?q=demograf%C3%ADa+OR+natalidad+OR+%22poblaci%C3%B3n+mundial%22+OR+censo&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Internacionales", "filtro": "ninguno"}
+  {"nombre": "Google Noticias — Población y demografía", "url": "https://news.google.com/rss/search?q=%28demograf%C3%ADa+OR+natalidad+OR+%22poblaci%C3%B3n+mundial%22%29+-Colombia&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Internacionales", "filtro": "ninguno"},
+
+  {"nombre": "El Tiempo — Colombia", "url": "https://www.eltiempo.com/rss/colombia.xml", "tema": "Colombia", "filtro": "ninguno", "max": 4},
+  {"nombre": "Infobae — Colombia", "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml", "tema": "Colombia", "filtro": "ninguno", "max": 4},
+  {"nombre": "Google Noticias — Colombia economía", "url": "https://news.google.com/rss/search?q=Colombia+econom%C3%ADa+OR+empresas+OR+inversi%C3%B3n&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Colombia", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Colombia ciencia e innovación", "url": "https://news.google.com/rss/search?q=Colombia+ciencia+OR+innovaci%C3%B3n+OR+investigaci%C3%B3n+OR+tecnolog%C3%ADa&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Colombia", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Colombia turismo y cultura", "url": "https://news.google.com/rss/search?q=Colombia+turismo+OR+cultura+OR+biodiversidad&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Colombia", "filtro": "ninguno"},
+  {"nombre": "Google Noticias — Colombia infraestructura", "url": "https://news.google.com/rss/search?q=Colombia+metro+OR+aeropuerto+OR+infraestructura+OR+%22obras+viales%22&hl=es-419&gl=CO&ceid=CO:es-419", "tema": "Colombia", "filtro": "ninguno"}
 ]

@@ -51,6 +51,15 @@
     {"tema": "IA", "nombre": "Google Noticias — Agentes y automatización", "url": "https://news.google.com/rss/search?q=%22agentes+de+IA%22+OR+%22automatizaci%C3%B3n+con+IA%22+OR+%22IA+generativa%22&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
 
     {"tema": "Internacionales", "nombre": "Google Noticias — Organismos internacionales", "url": "https://news.google.com/rss/search?q=ONU+OR+OMS+OR+UNESCO+OR+%22Banco+Mundial%22+acuerdo&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
-    {"tema": "Internacionales", "nombre": "Google Noticias — Población y demografía", "url": "https://news.google.com/rss/search?q=demograf%C3%ADa+OR+natalidad+OR+%22poblaci%C3%B3n+mundial%22+OR+censo&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"}
+    {"tema": "Internacionales", "nombre": "Google Noticias — Población y demografía", "url": "https://news.google.com/rss/search?q=demograf%C3%ADa+OR+natalidad+OR+%22poblaci%C3%B3n+mundial%22+OR+censo&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
+
+    {"tema": "Colombia", "nombre": "El Tiempo — Colombia", "url": "https://www.eltiempo.com/rss/colombia.xml", "estado": "sin verificar"},
+    {"tema": "Colombia", "nombre": "El Espectador — Colombia", "url": "https://www.elespectador.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml", "estado": "sin verificar"},
+    {"tema": "Colombia", "nombre": "Infobae — Colombia", "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml", "estado": "sin verificar"},
+    {"tema": "Colombia", "nombre": "Google Noticias — Colombia economía", "url": "https://news.google.com/rss/search?q=Colombia+econom%C3%ADa+OR+empresas+OR+inversi%C3%B3n&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
+    {"tema": "Colombia", "nombre": "Google Noticias — Colombia ciencia e innovación", "url": "https://news.google.com/rss/search?q=Colombia+ciencia+OR+innovaci%C3%B3n+OR+investigaci%C3%B3n+OR+tecnolog%C3%ADa&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
+    {"tema": "Colombia", "nombre": "Google Noticias — Colombia turismo y cultura", "url": "https://news.google.com/rss/search?q=Colombia+turismo+OR+cultura+OR+biodiversidad&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
+    {"tema": "Colombia", "nombre": "Google Noticias — Colombia infraestructura", "url": "https://news.google.com/rss/search?q=Colombia+metro+OR+aeropuerto+OR+infraestructura+OR+%22obras+viales%22&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"},
+    {"tema": "Internacionales", "nombre": "Google Noticias — Población y demografía (sin Colombia)", "url": "https://news.google.com/rss/search?q=%28demograf%C3%ADa+OR+natalidad+OR+%22poblaci%C3%B3n+mundial%22%29+-Colombia&hl=es-419&gl=CO&ceid=CO:es-419", "estado": "sin verificar"}
   ]
 }
