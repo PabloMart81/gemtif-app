@@ -1,6 +1,7 @@
 {
-  "_nota": "Orden = orden de las secciones en la página. 'incluir' son raíces (coinciden por prefijo); 'incluir_exactas' son palabras completas. Solo se usan con feeds de filtro 'incluir'. Sin tildes y en minúsculas.",
-  "orden": ["Música", "Videojuegos", "Ciencia", "Tecnología", "Deportes", "Economía", "Internacionales"],
+  "_nota": "Orden = orden de las secciones en la página. 'incluir' son raíces (coinciden por prefijo); 'incluir_exactas' son palabras completas. Solo se usan con feeds de filtro 'incluir'. Sin tildes y en minúsculas. Un tema de 'prioritarios' gana a cualquier otro cuando coincide.",
+  "prioritarios": ["IA"],
+  "orden": ["Música", "Videojuegos", "Ciencia", "IA", "Tecnología", "Deportes", "Economía", "Internacionales"],
   "temas": {
     "Música": {
       "incluir": [],
@@ -14,9 +15,13 @@
       "incluir": ["astronom", "telescopi", "galaxi", "exoplanet", "agujero negro", "asteroid", "cometa", "cosmos", "universo", "espacial", "arqueolog", "fosil", "yacimiento", "neandertal", "paleontolog", "fisica", "cuantic", "particula", "cientific", "genom", "neurocienc", "biolog", "vacuna", "oncolog", "descubren", "hallazgo", "investigadores"],
       "incluir_exactas": ["nasa", "esa", "cern", "adn", "marte", "luna", "cancer"]
     },
+    "IA": {
+      "incluir": ["inteligencia artificial", "aprendizaje automatico", "machine learning", "aprendizaje profundo", "deep learning", "red neuronal", "redes neuronal", "modelo de lenguaje", "modelos de lenguaje", "llm", "ia generativa", "chatbot", "agente de ia", "agentes de ia", "automatizaci", "chatgpt", "openai", "anthropic", "deepmind", "copilot", "mistral"],
+      "incluir_exactas": ["ia", "claude", "gemini", "grok", "agi"]
+    },
     "Tecnología": {
-      "incluir": ["inteligencia artificial", "chatgpt", "openai", "anthropic", "claude", "gemini", "llm", "algoritm", "robot", "dron", "chip", "procesador", "semiconduct", "nvidia", "software", "ciberseguridad", "ciberataque", "hacker", "ransomware", "malware", "vulnerabilidad", "smartphone", "iphone", "android", "windows", "linux", "ordenador", "computaci", "programaci", "aplicaci", "cifrado", "criptograf", "open source", "codigo abierto", "tecnolog"],
-      "incluir_exactas": ["ia", "app", "apps", "gpu", "cpu"]
+      "incluir": ["algoritm", "robot", "dron", "chip", "procesador", "semiconduct", "nvidia", "software", "ciberseguridad", "ciberataque", "hacker", "ransomware", "malware", "vulnerabilidad", "smartphone", "iphone", "android", "windows", "linux", "ordenador", "computaci", "programaci", "aplicaci", "cifrado", "criptograf", "open source", "codigo abierto", "tecnolog"],
+      "incluir_exactas": ["app", "apps", "gpu", "cpu"]
     },
     "Deportes": {
       "incluir": ["futbol", "champions", "premier league", "laliga", "bundesliga", "serie a italiana", "beisbol", "baloncesto", "hockey", "tenis", "wimbledon", "roland garros", "formula 1", "gran premio", "verstappen", "hamilton", "alcaraz", "sinner", "djokovic", "real madrid", "barcelona", "atletico de madrid", "manchester", "liverpool", "arsenal"],

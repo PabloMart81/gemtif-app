@@ -16,6 +16,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 ZONA = ZoneInfo("America/Bogota")
 MAX_POR_TEMA = 15
 MAX_POR_FUENTE = 6  # por fuente dentro de cada tema
+MAX_POR_FUENTE_GOOGLE = 3  # por fuente de Google Noticias dentro de cada tema
 MAX_AUDITORIA = 40
 MAX_RESUMEN = 280
 MAX_DIAS = 7  # notas más antiguas se descartan
@@ -86,6 +87,7 @@ def cargar_reglas():
         "excluir": patrones_de(exclusiones.get("palabras", []), exclusiones.get("palabras_exactas", [])),
         "excluir_url": exclusiones.get("excluir_url", []),
         "orden": temas["orden"],
+        "prioritarios": temas.get("prioritarios", []),
         "temas": {
             nombre: patrones_de(t.get("incluir", []), t.get("incluir_exactas", []))
             for nombre, t in temas["temas"].items()
@@ -110,6 +112,9 @@ def clasificar(titulo, resumen, link, feed, reglas):
     coinciden = [t for t in reglas["orden"] if palabra_excluida(texto, reglas["temas"].get(t, []))]
     if not coinciden:
         return "DESCARTADA", "sin tema"
+    prioritario = next((t for t in reglas["prioritarios"] if t in coinciden), None)
+    if prioritario:
+        return "TEMA", prioritario
     return "TEMA", feed["tema"] if feed["tema"] in coinciden else coinciden[0]
 
 
@@ -190,7 +195,8 @@ def seleccionar(items):
         if clave in vistos:
             continue
         vistos.add(clave)
-        if por_fuente.get(item["feed"], 0) >= MAX_POR_FUENTE:
+        tope = MAX_POR_FUENTE_GOOGLE if item["google"] else MAX_POR_FUENTE
+        if por_fuente.get(item["feed"], 0) >= tope:
             continue
         por_fuente[item["feed"]] = por_fuente.get(item["feed"], 0) + 1
         elegidos.append(item)
