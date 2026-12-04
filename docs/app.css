@@ -25,10 +25,10 @@ button { font-family: inherit; cursor: pointer; }
 /* Encabezado */
 .cab { display: flex; align-items: center; gap: 12px; padding: 20px 20px 14px; }
 .cab.inicio { padding-bottom: 10px; }
-.logo { width: 46px; height: 46px; flex-shrink: 0; border: 1.5px dashed #5B5838; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: var(--atenuado); font-size: 10px; font-weight: 800; letter-spacing: .08em; }
+.logo, .logo-h img { display: block; flex-shrink: 0; }
+.logo-h { margin: 0; flex: 1; min-width: 0; display: flex; }
 .cab-txt { flex: 1; min-width: 0; }
 .cab h1 { margin: 0; font-size: 24px; font-weight: 800; line-height: 1.1; }
-.cab.inicio h1 { letter-spacing: .1em; }
 .sub { font-size: 13px; color: var(--atenuado); font-weight: 600; }
 .lupa { width: 46px; height: 46px; flex-shrink: 0; border-radius: 50%; border: 1px solid var(--linea); background: var(--tarjeta); color: var(--texto); display: flex; align-items: center; justify-content: center; padding: 0; }
 

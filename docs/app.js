@@ -22,7 +22,6 @@ const TEMAS = {
   'Internacionales': { ic: 'i', g: 'n', desc: 'ONU, desastres naturales y demografía' }
 };
 
-const DIAS = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 const K_OCULTOS = 'gemtif.temasOcultos';
 const K_GUARDADOS = 'gemtif.guardados';
@@ -106,18 +105,12 @@ function relativo(iso) {
   return `hace ${Math.floor(h / 24)} d`;
 }
 
-function fechaHoy() {
-  const d = new Date();
-  return `${DIAS[d.getDay()]} ${d.getDate()} de ${MESES[d.getMonth()]}`;
-}
-
 // ---------- piezas ----------
 
-function cabecera(titulo, sub, extra, clase) {
-  return `<header class="cab ${clase || ''}">
-    <div class="logo">LOGO</div>
+function cabecera(titulo, sub) {
+  return `<header class="cab">
+    <img class="logo" src="logo-gemtif.svg" width="46" height="46" alt="GEMTIF">
     <div class="cab-txt"><h1>${esc(titulo)}</h1><div class="sub">${esc(sub)}</div></div>
-    ${extra || ''}
   </header>`;
 }
 
@@ -228,7 +221,7 @@ function pantallaInicio() {
   const lupa = `<button class="lupa" data-accion="buscar" aria-label="Buscar" aria-expanded="${estado.buscando}" aria-controls="busqueda">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
   </button>`;
-  return cabecera('GEMTIF', fechaHoy(), lupa, 'inicio') +
+  return `<header class="cab inicio"><h1 class="logo-h"><img src="logo-gemtif-horizontal.svg" width="159" height="60" alt="GEMTIF"></h1>${lupa}</header>` +
     `<div class="estado" id="estado" hidden></div>
     <div class="busqueda" id="busqueda" ${estado.buscando ? '' : 'hidden'}>
       <input type="search" id="consulta" aria-label="Buscar noticias" placeholder="Buscar noticias" autocomplete="off" value="${esc(estado.consulta)}">

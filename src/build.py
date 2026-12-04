@@ -6,7 +6,7 @@ import json
 import re
 import socket
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -18,6 +18,7 @@ MAX_POR_TEMA = 15
 MAX_POR_FUENTE = 6  # por fuente dentro de cada tema
 MAX_AUDITORIA = 40
 MAX_RESUMEN = 280
+MAX_DIAS = 7  # notas más antiguas se descartan
 
 socket.setdefaulttimeout(30)  # evita que un feed colgado bloquee el build
 
@@ -135,22 +136,41 @@ def leer_feed(feed, reglas, stats, auditoria):
         resumen = texto_plano(entrada.get("summary", ""))
         link = entrada.get("link", "")
         fecha = datetime(*tupla[:6], tzinfo=timezone.utc).astimezone(ZONA)
+        if fecha < datetime.now(ZONA) - timedelta(days=MAX_DIAS):
+            stats["descartadas"] += 1
+            stats["antiguas"] += 1
+            auditoria["DESCARTADA"].append((fecha, f"DESCARTADA [antigua] {titulo}"))
+            continue
         tipo, valor = clasificar(titulo, resumen, link, feed, reglas)
         if tipo != "TEMA":
             stats["excluidas" if tipo == "EXCLUIDA" else "descartadas"] += 1
             auditoria[tipo].append((fecha, f"{tipo} [{valor}] {titulo}"))
             continue
+        google = "news.google.com" in feed["url"]
+        vaciado = repite_titulo(titulo, resumen, google)
+        stats["extractos_vacios"] += vaciado
         items.append({
             "titulo": titulo,
             "link": link,
             "fecha": fecha,
-            "resumen": resumen,
+            "resumen": "" if vaciado else resumen,
+            "vaciado": vaciado,
             "feed": nombre,
             "tema": valor,
-            "google": "news.google.com" in feed["url"],
+            "google": google,
             "imagen": imagen_de(entrada),
         })
     return items
+
+
+def repite_titulo(titulo, resumen, google):
+    """True si el resumen normalizado es igual al título o empieza por él.
+    En Google Noticias el título trae el sufijo " - Fuente" y el resumen no: se quita del título."""
+    t = re.sub(r"\s+", " ", normalizar(titulo)).strip()
+    if google:
+        t = t.rsplit(" - ", 1)[0]
+    r = re.sub(r"\s+", " ", normalizar(resumen)).strip()
+    return bool(t) and r.startswith(t)
 
 
 def clave_titulo(item):
@@ -200,7 +220,8 @@ def main():
     tabla = []
     auditoria = {"EXCLUIDA": [], "DESCARTADA": []}
     for feed in feeds:
-        stats = {"leidas": 0, "sin_fecha": 0, "excluidas": 0, "descartadas": 0}
+        stats = {"leidas": 0, "sin_fecha": 0, "excluidas": 0, "descartadas": 0,
+                 "antiguas": 0, "extractos_vacios": 0}
         for item in leer_feed(feed, reglas, stats, auditoria):
             por_tema.setdefault(item["tema"], []).append(item)
         tabla.append((feed, stats))
@@ -234,6 +255,12 @@ def main():
         print(f"\n{tipo} — {min(len(lineas), MAX_AUDITORIA)} más recientes de {len(lineas)}:")
         for _, linea in lineas[:MAX_AUDITORIA]:
             print(linea)
+    antiguas = {feed["nombre"]: s["antiguas"] for feed, s in tabla if s["antiguas"]}
+    print(f"\nDescartadas por antigua (más de {MAX_DIAS} días): {sum(antiguas.values())}")
+    for nombre, n in sorted(antiguas.items(), key=lambda par: -par[1]):
+        print(f"  {nombre}: {n}")
+    print(f"Extractos vaciados (repiten el título): {sum(s['extractos_vacios'] for _, s in tabla)} "
+          f"clasificadas, {sum(i['vaciado'] for i in todas)} publicadas")
     print(f"\nEscrito: {salida.relative_to(RAIZ)}")
 
 
