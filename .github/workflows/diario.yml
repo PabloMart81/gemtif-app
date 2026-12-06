@@ -5,11 +5,20 @@ on:
     - cron: "23 9 * * *"    # principal: 4:23 a. m. en Bogotá (UTC−5)
     - cron: "47 10 * * *"   # respaldo: 5:47 a. m.; solo publica si el principal no lo hizo
   workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Publicar aunque ya se haya publicado hace poco"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
 permissions:
   contents: write
+
+concurrency:
+  group: publicacion-diaria
+  cancel-in-progress: false
 
 jobs:
   publicar:
@@ -17,16 +26,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Comprobar si ya se publicó hoy (solo en el respaldo)
+      - name: Comprobar si ya se publicó hace poco (no en push ni con forzar)
         id: comprobar
-        if: github.event.schedule == '47 10 * * *'
+        if: github.event_name != 'push' && inputs.forzar != true
         run: |
-          HOY=$(TZ=America/Bogota date +%F)
-          PUB=$(curl -fsS "https://gemtif-app.web.app/data/articulos.json?t=$(date +%s)" \
-                | python3 -c "import json,sys; print(json.load(sys.stdin)['generado'][:10])" || true)
-          echo "Publicado: ${PUB:-desconocido} | Hoy (Bogotá): $HOY"
-          if [ "$PUB" = "$HOY" ]; then
-            echo "Ya se publicó hoy; el respaldo no consulta las fuentes."
+          GEN=$(curl -fsS "https://gemtif-app.web.app/data/articulos.json?t=$(date +%s)" \
+                | python3 -c "import json,sys; print(json.load(sys.stdin)['generado'])" || true)
+          echo "Publicado: ${GEN:-desconocido} | Ahora (UTC): $(date -u +%FT%TZ)"
+          if [ -n "$GEN" ] && GEN="$GEN" python3 -c "import os,sys; from datetime import datetime,timezone,timedelta; sys.exit(0 if datetime.now(timezone.utc) - datetime.fromisoformat(os.environ['GEN']) < timedelta(hours=3) else 1)"; then
+            echo "Publicado hace menos de 3 h; no se consultan las fuentes"
             echo "saltar=true" >> "$GITHUB_OUTPUT"
           fi
 
